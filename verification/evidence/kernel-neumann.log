@@ -1,0 +1,4 @@
+$ lake env leanchecker -v KdV.Paper.NguyenEndpoints
+replaying KdV.Paper.NguyenEndpoints
+
+Exit code: 0

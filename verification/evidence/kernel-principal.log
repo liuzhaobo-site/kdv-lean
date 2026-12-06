@@ -1,0 +1,4 @@
+$ lake env leanchecker -v KdV.Paper.PrincipalCorollary
+replaying KdV.Paper.PrincipalCorollary
+
+Exit code: 0

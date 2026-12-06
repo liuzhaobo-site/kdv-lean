@@ -1,0 +1,7517 @@
+{
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "modules": {
+    "KdV.Control.AdjointDerivatives": {
+      "source": "KdV/Control/AdjointDerivatives.lean",
+      "sha256": "f080405b28282bfd23998fe8c32ea51476c002dbd13ea29d7636a11f3b02b8de",
+      "imports": [
+        "KdV.Control.WeakEquation"
+      ],
+      "theorems": [
+        "KdV.adjoint_spatial_slice",
+        "KdV.adjoint_spatial_jet",
+        "KdV.adjoint_spatial_cont",
+        "KdV.adjoint_time_jet",
+        "KdV.adjoint_first_partials"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.AdjointHigher": {
+      "source": "KdV/Control/AdjointHigher.lean",
+      "sha256": "8f1b74d4a18944ff2c17042a51fc977cf06afa6095de5d1c5e427ffeaa8decc3",
+      "imports": [
+        "KdV.Control.AdjointDerivatives"
+      ],
+      "theorems": [
+        "KdV.spatial_partial_contDiffOn",
+        "KdV.adjoint_third_spatial_cont"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.ClassicalEnergy": {
+      "source": "KdV/Control/ClassicalEnergy.lean",
+      "sha256": "2cc474174917ce2fcbf24e0c8d2f24f36a04586eef9dd5b3a7332bc649932511",
+      "imports": [
+        "KdV.Moment.Balance"
+      ],
+      "theorems": [
+        "KdV.energyFlux_derivative",
+        "KdV.classical_energy_rate"
+      ],
+      "definitions": [
+        "KdV.energyFlux"
+      ]
+    },
+    "KdV.Control.ClassicalForcedWeak": {
+      "source": "KdV/Control/ClassicalForcedWeak.lean",
+      "sha256": "28ea6bb9958e6e0e5644f2719c555f99f8b149d4b468748596c37b4711127b9c",
+      "imports": [
+        "KdV.Control.ClassicalLinearBound"
+      ],
+      "theorems": [
+        "KdV.forcedTimeRate_cont",
+        "KdV.linear_spatial_green",
+        "KdV.linear_temporal_green",
+        "KdV.classical_forcedWeak"
+      ],
+      "definitions": [
+        "KdV.forcedTimeRate"
+      ]
+    },
+    "KdV.Control.ClassicalGreen": {
+      "source": "KdV/Control/ClassicalGreen.lean",
+      "sha256": "523c61545bbd85397a4c2e25c1b326c18eec36abf19a7cbf081652d46757cf7e",
+      "imports": [
+        "KdV.Control.AdjointDerivatives",
+        "KdV.Control.ClassicalProfiles",
+        "KdV.Moment.Green"
+      ],
+      "theorems": [
+        "KdV.integral_intervalMeasure",
+        "KdV.testTimeRate_cont",
+        "KdV.classical_spatial_green",
+        "KdV.classical_temporal_green"
+      ],
+      "definitions": [
+        "KdV.testTimeRate"
+      ]
+    },
+    "KdV.Control.ClassicalLinearBound": {
+      "source": "KdV/Control/ClassicalLinearBound.lean",
+      "sha256": "b1c51c6e305d1305d17aebaf8296dfa01ab26e46dbd3a590d6a5a36a3cc9487c",
+      "imports": [
+        "KdV.Control.DenseLinearResponse",
+        "KdV.Control.LinearEnergyEstimate",
+        "KdV.Estimates.SmoothMoment",
+        "KdV.Control.ClassicalGreen"
+      ],
+      "theorems": [
+        "KdV.classicalLinearSolver_bound"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.ClassicalProfiles": {
+      "source": "KdV/Control/ClassicalProfiles.lean",
+      "sha256": "25be9f8b6ba2093100adafa1967627e2364753386066df59528e16f7a50d0ee8",
+      "imports": [
+        "KdV.Control.Primitive",
+        "KdV.Lift.ClassicalLift"
+      ],
+      "theorems": [
+        "KdV.fieldState_continuous",
+        "KdV.fieldState_ae",
+        "KdV.continuous_memLp_segment",
+        "KdV.classical_dirichlet_slice"
+      ],
+      "definitions": [
+        "KdV.fieldProfile",
+        "KdV.fieldState"
+      ]
+    },
+    "KdV.Control.ClassicalWeak": {
+      "source": "KdV/Control/ClassicalWeak.lean",
+      "sha256": "49e0f23f41f24ce8515f3eecb943ce79aa073f013d4bb99f944c524f0371fc24",
+      "imports": [
+        "KdV.Control.ClassicalGreen"
+      ],
+      "theorems": [
+        "KdV.classical_energy_solution"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.Closure": {
+      "source": "KdV/Control/Closure.lean",
+      "sha256": "a64ccec84600b4e48c62e323efec03beee2da6ad5c7a448c25ed77f2983acd6f",
+      "imports": [
+        "KdV.Control.Density"
+      ],
+      "theorems": [
+        "KdV.approximate_inside_ball",
+        "KdV.lowerBound_of_smooth"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.CompatibilityData": {
+      "source": "KdV/Control/CompatibilityData.lean",
+      "sha256": "7ff1caf012a04bf3af097434cef83c42811e93b8b1edbcd0ea8ebe7bf905cc55",
+      "imports": [
+        "KdV.Control.TestOperator"
+      ],
+      "theorems": [
+        "KdV.compact_data_compatible"
+      ],
+      "definitions": [
+        "KdV.testMul",
+        "KdV.initialJet"
+      ]
+    },
+    "KdV.Control.ConcreteGenerators": {
+      "source": "KdV/Control/ConcreteGenerators.lean",
+      "sha256": "b7417e2ebec1426268b7142b6f7bf73a65976c9a668361b2e0942c42ebc5ff3a",
+      "imports": [
+        "KdV.Control.RegularSourceData",
+        "KdV.Control.LinearResponseGenerators"
+      ],
+      "theorems": [
+        "KdV.classical_generators_of_orbits"
+      ],
+      "definitions": [
+        "KdV.PhysicalOrbitRealization"
+      ]
+    },
+    "KdV.Control.ControlSourcePrefix": {
+      "source": "KdV/Control/ControlSourcePrefix.lean",
+      "sha256": "47244e56a0fe3739e079d6c49eb1523c391fa5814c5a142a8a003f4488aa2fef",
+      "imports": [
+        "KdV.Control.KernelResidual",
+        "KdV.Control.ForcedParameter",
+        "KdV.Control.SourceCausality"
+      ],
+      "theorems": [
+        "KdV.beforeTimeCLM_smul",
+        "KdV.all_ports_zero_prefix",
+        "KdV.LinearNeumannResponse.linearInput_prefix_gradient"
+      ],
+      "definitions": [
+        "KdV.beforeTimeCLM"
+      ]
+    },
+    "KdV.Control.DelayEnergy": {
+      "source": "KdV/Control/DelayEnergy.lean",
+      "sha256": "0b6f16cfe5d577ce7e523f2a85fde752b3be074921847ab59c3d9f66c09bc3ea",
+      "imports": [
+        "KdV.Control.TimeDelay"
+      ],
+      "theorems": [
+        "KdV.flatten_delayedProfile",
+        "KdV.rightShiftEnergy_norm_le",
+        "KdV.rightShift_energyProduct"
+      ],
+      "definitions": [
+        "KdV.delayedProfile",
+        "KdV.rightShiftEnergy"
+      ]
+    },
+    "KdV.Control.DelayWeak": {
+      "source": "KdV/Control/DelayWeak.lean",
+      "sha256": "bed22ae7bafe5055db4a20d90d212ae6c9337be64f2dc8c8b3fe26e8a6d29e0d",
+      "imports": [
+        "KdV.Control.KernelResidual",
+        "KdV.Control.DelayEnergy"
+      ],
+      "theorems": [
+        "KdV.ForcedWeak.congr_state",
+        "KdV.forcedWeak_rightShift",
+        "KdV.nonlinear_forcedWeak_rightShift"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.DenseLinearResponse": {
+      "source": "KdV/Control/DenseLinearResponse.lean",
+      "sha256": "21d2f88b1e28871eeb638f436200a38a458ac0a821342fff8fecd48a3b68f2e9",
+      "imports": [
+        "KdV.Control.WeakLimit",
+        "KdV.Control.AdjointHigher",
+        "KdV.Control.Density"
+      ],
+      "theorems": [
+        "KdV.exactForcedWeak_closed",
+        "KdV.denseNeumannInput",
+        "KdV.extendLinearNeumann"
+      ],
+      "definitions": [
+        "KdV.responseOfEnergySolver"
+      ]
+    },
+    "KdV.Control.Density": {
+      "source": "KdV/Control/Density.lean",
+      "sha256": "3710eb5d8bd7d9aa3a878d67c43c58b8e6e007302b9bf185543115b231b73fc1",
+      "imports": [
+        "KdV.Control.Spaces"
+      ],
+      "theorems": [
+        "KdV.smoothControls_dense"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.Direction": {
+      "source": "KdV/Control/Direction.lean",
+      "sha256": "2cd8b80dcbf131203b5fb596caa8c6f1e0d8562a616d8d97093648ac3dd14fcb",
+      "imports": [
+        "KdV.Control.Density"
+      ],
+      "theorems": [
+        "KdV.normalized_direction"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.EllipticRegularity": {
+      "source": "KdV/Control/EllipticRegularity.lean",
+      "sha256": "e484069bf0205bb8b847a1668d8fdf222b2c1d21514faf5ef2a497d762227257",
+      "imports": [
+        "KdV.Control.SecondEnergyJet",
+        "KdV.Control.OrbitClassical"
+      ],
+      "theorems": [
+        "KdV.weak_of_within_continuous",
+        "KdV.SecondEnergyJet.classicalSource_exists"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.EndpointLogic": {
+      "source": "KdV/Control/EndpointLogic.lean",
+      "sha256": "b26917a5e3697a915b067a7d0eff80da24ccd984e3c79373a0017ce020d573e6",
+      "imports": [],
+      "theorems": [
+        "KdV.null_of_exact",
+        "KdV.not_locallyNull_of_ray",
+        "KdV.control_pullback",
+        "KdV.least_nonnegative_order"
+      ],
+      "definitions": [
+        "KdV.LocallyNull",
+        "KdV.LocallyExact"
+      ]
+    },
+    "KdV.Control.EnergyBudget": {
+      "source": "KdV/Control/EnergyBudget.lean",
+      "sha256": "a67177ebc5424ee42d939d360fee859705937a6c65884f003a362b76b5d97e6a",
+      "imports": [
+        "KdV.Control.ClassicalEnergy",
+        "KdV.Estimates.Sobolev"
+      ],
+      "theorems": [
+        "KdV.energy_budget"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.EnergySpace": {
+      "source": "KdV/Control/EnergySpace.lean",
+      "sha256": "3b7b4d3d5228af68e4404165b2522a7143626f137a0b91b847f5ab2510a31f8d",
+      "imports": [
+        "KdV.Control.Primitive"
+      ],
+      "theorems": [
+        "KdV.energyPair_iff",
+        "KdV.energy_norm_compare"
+      ],
+      "definitions": [
+        "KdV.MixedL2",
+        "KdV.EnergyPair",
+        "KdV.energyConstraints",
+        "KdV.EnergyBanach",
+        "KdV.evalEnergy",
+        "KdV.energyPaperNorm"
+      ]
+    },
+    "KdV.Control.EnergyTimeRegularity": {
+      "source": "KdV/Control/EnergyTimeRegularity.lean",
+      "sha256": "0a4f5b84d9a3e8cf2e5dbe15b87239493e534bf25c7a7c2e334e6a3b9b5a60c9",
+      "imports": [
+        "KdV.Control.EnergySpace",
+        "KdV.Control.WeakDerivativeGraph"
+      ],
+      "theorems": [
+        "KdV.DirichletSlice.weak",
+        "KdV.interval_integral_congr_from_ae",
+        "KdV.timeIntegratedGradient_cont",
+        "KdV.energyCurve_continuous",
+        "KdV.energy_time_slice",
+        "KdV.integratedGradient_derivative"
+      ],
+      "definitions": [
+        "KdV.energyCurve",
+        "KdV.timeIntegratedGradient"
+      ]
+    },
+    "KdV.Control.EnergyTranslation": {
+      "source": "KdV/Control/EnergyTranslation.lean",
+      "sha256": "a0eccf86960b0369db0bbd4ccbfdfdf75b5d5ab9716c2ee7fe4d76b1b52af0e5",
+      "imports": [
+        "KdV.Control.SecondEnergyJet"
+      ],
+      "theorems": [
+        "KdV.interval_translate_measure",
+        "KdV.interval_translate_ae",
+        "KdV.interval_translate_memLp",
+        "KdV.translatedEnergy_curve",
+        "KdV.translatedEnergy_gradient"
+      ],
+      "definitions": [
+        "KdV.translatedEnergyPair",
+        "KdV.translatedEnergy"
+      ]
+    },
+    "KdV.Control.ForcedParameter": {
+      "source": "KdV/Control/ForcedParameter.lean",
+      "sha256": "69882cc306cd413db739eb628c6e3d816d1a4003788021048ba79d91274a907e",
+      "imports": [
+        "KdV.Control.QuadraticSmooth",
+        "KdV.Control.WeakLimit"
+      ],
+      "theorems": [
+        "KdV.LinearNeumannResponse.linearInputCLM_apply",
+        "KdV.LinearNeumannResponse.forced_mild_iff",
+        "KdV.LinearNeumannResponse.duhamel_contracts",
+        "KdV.LinearNeumannResponse.exists_forced_trajectory",
+        "KdV.LinearNeumannResponse.forcedTrajectory_spec",
+        "KdV.LinearNeumannResponse.forcedTrajectory_weak",
+        "KdV.LinearNeumannResponse.forcedTrajectory_unique",
+        "KdV.LinearNeumannResponse.forcedTrajectory_contDiffAt",
+        "KdV.LinearNeumannResponse.forcedWeak_family_contDiffAt",
+        "KdV.LinearNeumannResponse.timeProfile_contDiffAt_of_shift"
+      ],
+      "definitions": [
+        "KdV.LinearNeumannResponse.linearInputCLM",
+        "KdV.LinearNeumannResponse.forcedTrajectory"
+      ]
+    },
+    "KdV.Control.ForcedPrefix": {
+      "source": "KdV/Control/ForcedPrefix.lean",
+      "sha256": "fb3186ca4c6315ab648d519384fd33004a708f6d67f968f35caed79e05b5da28",
+      "imports": [
+        "KdV.Control.ControlSourcePrefix"
+      ],
+      "theorems": [
+        "KdV.LinearNeumannResponse.prefixBilinear_bound",
+        "KdV.LinearNeumannResponse.forced_mild_prefix_gradient",
+        "KdV.LinearNeumannResponse.forced_prefix_unique",
+        "KdV.LinearNeumannResponse.forcedTrajectory_prefix_eq"
+      ],
+      "definitions": [
+        "KdV.LinearNeumannResponse.prefixBilinear"
+      ]
+    },
+    "KdV.Control.ForcingDensity": {
+      "source": "KdV/Control/ForcingDensity.lean",
+      "sha256": "aa4034ba57399de32502b3e3be6bb630cf9ec3d9d921ac4b22023be20ced14b7",
+      "imports": [
+        "KdV.Control.DenseLinearResponse"
+      ],
+      "theorems": [
+        "KdV.sourceTensor_cont",
+        "KdV.sourceTensor_ae",
+        "KdV.smoothForcings_dense",
+        "KdV.compatibleInput_dense"
+      ],
+      "definitions": [
+        "KdV.sourceTensor",
+        "KdV.smoothForcings"
+      ]
+    },
+    "KdV.Control.HomogeneousEvolution": {
+      "source": "KdV/Control/HomogeneousEvolution.lean",
+      "sha256": "032414937b30d9c723b987b9481f4c5ac36b29583fd69717d347e9507cc67a2d",
+      "imports": [
+        "KdV.Control.YosidaLimit"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.core_uniform_cauchy",
+        "KdV.ShiftFamily.approx_lipschitz",
+        "KdV.ShiftFamily.uniform_cauchy",
+        "KdV.ShiftFamily.homogeneous_uniform",
+        "KdV.ShiftFamily.homogeneous_continuous",
+        "KdV.ShiftFamily.tendsto_homogeneous",
+        "KdV.ShiftFamily.homogeneous_zero",
+        "KdV.ShiftFamily.homogeneous_contraction",
+        "KdV.ShiftFamily.homogeneous_add_time"
+      ],
+      "definitions": [
+        "KdV.ShiftFamily.approxOrbit",
+        "KdV.ShiftFamily.homogeneous",
+        "KdV.ShiftFamily.solutionOperator"
+      ]
+    },
+    "KdV.Control.HomogeneousGenerator": {
+      "source": "KdV/Control/HomogeneousGenerator.lean",
+      "sha256": "3b8ff20f597b5fbeda54c1a948de13a4fb416a5078143ae01d27539b91aa0f16",
+      "imports": [
+        "KdV.Control.HomogeneousEvolution"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.shift_vanishes",
+        "KdV.ShiftFamily.homogeneous_integral",
+        "KdV.ShiftFamily.homogeneous_commute",
+        "KdV.ShiftFamily.homogeneous_derivative",
+        "KdV.ShiftFamily.generator_iff"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.KernelResidual": {
+      "source": "KdV/Control/KernelResidual.lean",
+      "sha256": "7991fb7f94e71fe50ce8cdce0a04d9e3f245a41d9631b8f09f631f74b829f0f9",
+      "imports": [
+        "KdV.Control.TimeDelay"
+      ],
+      "theorems": [
+        "KdV.AdjointKernel.probe",
+        "KdV.AdjointKernel.load_integrable",
+        "KdV.AdjointKernel.forced_integral"
+      ],
+      "definitions": [
+        "KdV.KernelData",
+        "KdV.AdjointKernel.load"
+      ]
+    },
+    "KdV.Control.LinearEnergyEstimate": {
+      "source": "KdV/Control/LinearEnergyEstimate.lean",
+      "sha256": "717eca219b94c59fac9f5675af11296db11a30cbcb163d7b425e57584a0fc5c9",
+      "imports": [
+        "KdV.Control.LinearMultiplier",
+        "KdV.Estimates.Sobolev",
+        "KdV.Estimates.Monotone"
+      ],
+      "theorems": [
+        "KdV.linear_energy_sup",
+        "KdV.linear_energy_estimate"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.LinearMultiplier": {
+      "source": "KdV/Control/LinearMultiplier.lean",
+      "sha256": "fc9d87cfbc2849dbd7ca76a34740685e358a3358c585075e56866b7c51142a6c",
+      "imports": [
+        "KdV.Moment.PaperDerivative"
+      ],
+      "theorems": [
+        "KdV.linear_multiplier"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.LinearResponseGenerators": {
+      "source": "KdV/Control/LinearResponseGenerators.lean",
+      "sha256": "6ba93a7227c95af55b1fdb0d01fafb3b3d6c13161a8cfc219b16606ec464053d",
+      "imports": [
+        "KdV.Control.SmoothLinearExtension"
+      ],
+      "theorems": [
+        "KdV.HasClassicalNeumann.add",
+        "KdV.HasClassicalNeumann.smul",
+        "KdV.testTensor_ae",
+        "KdV.ClassicalNeumannGenerators.onCompatible",
+        "KdV.ClassicalNeumannGenerators.boundedSolver",
+        "KdV.ClassicalNeumannGenerators.uniformly_bounded_solvers"
+      ],
+      "definitions": [
+        "KdV.HasClassicalNeumann",
+        "KdV.initialInput",
+        "KdV.controlInput",
+        "KdV.sourceInput",
+        "KdV.ClassicalNeumannGenerators"
+      ]
+    },
+    "KdV.Control.LinearWeakUniqueness": {
+      "source": "KdV/Control/LinearWeakUniqueness.lean",
+      "sha256": "63ce3462bf6977e1780b58c210aaee07900b0f979822d42de921943f213743bc",
+      "imports": [
+        "KdV.Operator.AdjointKernel",
+        "KdV.Operator.FractionalGraph",
+        "KdV.Control.WeakLimit"
+      ],
+      "theorems": [
+        "KdV.ZeroKernelTests.integrated",
+        "KdV.ZeroKernelTests.zero_trajectory",
+        "KdV.forcedWeak_integrated",
+        "KdV.forcedWeak_zero_unique"
+      ],
+      "definitions": [
+        "KdV.ZeroKernelTests"
+      ]
+    },
+    "KdV.Control.LocalTranslation": {
+      "source": "KdV/Control/LocalTranslation.lean",
+      "sha256": "7abb7fc7f7f75f2affa5afab11b5ee5080ad535cc97a0aa9dd218b1c242fbc2a",
+      "imports": [
+        "KdV.Control.DelayWeak",
+        "KdV.Control.ForcedParameter"
+      ],
+      "theorems": [
+        "KdV.rightShiftEnergy_state",
+        "KdV.rightShiftLp_of_translated",
+        "KdV.LinearNeumannResponse.forcedTrajectory_delay",
+        "KdV.LinearNeumannResponse.forcedTrajectory_local_translation"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.ManufacturedEnergy": {
+      "source": "KdV/Control/ManufacturedEnergy.lean",
+      "sha256": "56915a05b1a64ab7bcacc666de23498262c6f07a96f7cffcbf6edd1ce63b686b",
+      "imports": [
+        "KdV.Control.SmoothLinearExtension",
+        "KdV.Control.ForcedParameter"
+      ],
+      "theorems": [
+        "KdV.flatten_trajectoryProfile",
+        "KdV.classicalEnergyPair_grad",
+        "KdV.classicalEnergyState_val",
+        "KdV.LinearNeumannResponse.classical_energy_mild",
+        "KdV.trajectoryProfile_family_cont",
+        "KdV.classicalEnergyPair_family_cont"
+      ],
+      "definitions": [
+        "KdV.trajectoryProfile",
+        "KdV.classicalEnergyPair",
+        "KdV.classicalEnergyState"
+      ]
+    },
+    "KdV.Control.MotherControl": {
+      "source": "KdV/Control/MotherControl.lean",
+      "sha256": "17f7d009ceea4a87ddf4021772843efa7c53b0630ede18fbb773f1087dbf0950",
+      "imports": [
+        "KdV.Control.TranslatedData",
+        "KdV.Control.TestOperator",
+        "KdV.Control.TimeDelay"
+      ],
+      "theorems": [
+        "KdV.motherControl_smooth",
+        "KdV.motherControl_before",
+        "KdV.motherControl_after",
+        "KdV.motherControl_shiftedLp_norm"
+      ],
+      "definitions": [
+        "KdV.motherControl"
+      ]
+    },
+    "KdV.Control.MotherTrajectory": {
+      "source": "KdV/Control/MotherTrajectory.lean",
+      "sha256": "724543468e3aaf0f2a43ff485b6ed27a34d8d6160d0c906a20de0dc834321d1e",
+      "imports": [
+        "KdV.Control.MotherControl",
+        "KdV.Control.ShiftedTrajectory"
+      ],
+      "theorems": [
+        "KdV.LinearNeumannResponse.motherTrajectory_family",
+        "KdV.LinearNeumannResponse.motherTrajectory_eventually_weak"
+      ],
+      "definitions": [
+        "KdV.motherInput"
+      ]
+    },
+    "KdV.Control.NeumannCausality": {
+      "source": "KdV/Control/NeumannCausality.lean",
+      "sha256": "4b6a017e87ea71bc2bb203454336ebdb99e1080182f70ed2f2e24fb6cc9dd249",
+      "imports": [
+        "KdV.Control.NonlinearNeumann"
+      ],
+      "theorems": [
+        "KdV.beforeTime_ae",
+        "KdV.beforeTime_norm",
+        "KdV.beforeTime_add",
+        "KdV.beforeTime_neg",
+        "KdV.beforeTime_terminal",
+        "KdV.beforeTime_square",
+        "KdV.beforeTime_norm_cont",
+        "KdV.beforeTime_product",
+        "KdV.LinearNeumannResponse.causal_prefix_bound",
+        "KdV.LinearNeumannResponse.all_mild_in_ball",
+        "KdV.LinearNeumannResponse.pack_energy_solution",
+        "KdV.LinearNeumannResponse.unique_energy_solution"
+      ],
+      "definitions": [
+        "KdV.beforeTime",
+        "KdV.LinearNeumannResponse.Causal"
+      ]
+    },
+    "KdV.Control.NeumannLifting": {
+      "source": "KdV/Control/NeumannLifting.lean",
+      "sha256": "2156e11e9825b57557281e4e58276717227ad5e1bd5a00223585d890aa594fd5",
+      "imports": [
+        "KdV.Control.RegularLinearOrbit"
+      ],
+      "theorems": [
+        "KdV.neumannShape_traces",
+        "KdV.neumannShape_jets",
+        "KdV.shapeState_ae",
+        "KdV.slopeState_ae",
+        "KdV.ShiftFamily.boundaryCorrection_initial",
+        "KdV.neumann_lift_cancellation",
+        "KdV.addNeumannLift_recovers"
+      ],
+      "definitions": [
+        "KdV.neumannShape",
+        "KdV.neumannSlope",
+        "KdV.shapeState",
+        "KdV.slopeState",
+        "KdV.ShiftFamily.boundaryCorrection",
+        "KdV.addNeumannLift"
+      ]
+    },
+    "KdV.Control.NguyenSolution": {
+      "source": "KdV/Control/NguyenSolution.lean",
+      "sha256": "f02a3e9dc784f4247a35a37b10b85b643fdaf743cb42668af11dc0982f9ad18f",
+      "imports": [
+        "KdV.Control.EnergyTimeRegularity",
+        "KdV.Control.NonlinearNeumann"
+      ],
+      "theorems": [
+        "KdV.EnergySolution.nguyen",
+        "KdV.nguyen_recover_traces"
+      ],
+      "definitions": [
+        "KdV.NguyenSolution"
+      ]
+    },
+    "KdV.Control.NonlinearNeumann": {
+      "source": "KdV/Control/NonlinearNeumann.lean",
+      "sha256": "97c2e5c5671377f49283d3ecce777370ebad63930ed31f6d3b72a92baf95c451",
+      "imports": [
+        "KdV.Control.SpaceTimeProduct",
+        "KdV.Control.QuadraticFlow"
+      ],
+      "theorems": [
+        "KdV.forcedWeak_neg_product",
+        "KdV.LinearNeumannResponse.duhamel_apply",
+        "KdV.LinearNeumannResponse.duhamel_norm",
+        "KdV.LinearNeumannResponse.mild_iff",
+        "KdV.LinearNeumannResponse.energy_of_mild",
+        "KdV.LinearNeumannResponse.small_lipschitz",
+        "KdV.LinearNeumannResponse.small_unique",
+        "KdV.LinearNeumannResponse.solutionRadius_pos",
+        "KdV.LinearNeumannResponse.dataRadius_pos",
+        "KdV.LinearNeumannResponse.radius_contracts",
+        "KdV.LinearNeumannResponse.exists_small_solution"
+      ],
+      "definitions": [
+        "KdV.KdVForcing",
+        "KdV.NeumannData",
+        "KdV.ForcedWeak",
+        "KdV.LinearNeumannResponse",
+        "KdV.LinearNeumannResponse.duhamel",
+        "KdV.LinearNeumannResponse.solutionRadius",
+        "KdV.LinearNeumannResponse.dataRadius"
+      ]
+    },
+    "KdV.Control.NonlinearRestriction": {
+      "source": "KdV/Control/NonlinearRestriction.lean",
+      "sha256": "51f1b846b476973e02fac6ab0013d887a155e8d98eb701c91ffc922d106ff6ad",
+      "imports": [
+        "KdV.Control.WeakRestriction"
+      ],
+      "theorems": [
+        "KdV.translated_energy_product",
+        "KdV.nonlinearWeak_restrict_translate"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.OrbitClassical": {
+      "source": "KdV/Control/OrbitClassical.lean",
+      "sha256": "8267afe7c16471577630f5f22f8e651f81bd14614488293d316ca87ffeb73057",
+      "imports": [
+        "KdV.Operator.GreenDerivatives",
+        "KdV.Control.RegularLinearOrbit",
+        "KdV.Lift.CylinderExtension"
+      ],
+      "theorems": [
+        "KdV.derivativeWithin_of_weak_continuous",
+        "KdV.RegularLinearOrbit.classicalField_exists"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.PastForcing": {
+      "source": "KdV/Control/PastForcing.lean",
+      "sha256": "7a1c766d8461e48ce4191e1bc8b25fd60fbc6218b8d27643c5a68ef403cf2aff",
+      "imports": [
+        "KdV.Control.PreparedTrajectory"
+      ],
+      "theorems": [
+        "KdV.pastPart_contDiff_two",
+        "KdV.pastFieldState_contDiff_two",
+        "KdV.bodyState_ae",
+        "KdV.bodyState_cont",
+        "KdV.bodyState_zero",
+        "KdV.pastBodyState_contDiff_two",
+        "KdV.pastBodyState_cont",
+        "KdV.shiftedLp_zeroShift_cont",
+        "KdV.shiftedLp_zeroShift_norm_tendsto_zero",
+        "KdV.bodyForcings_tendsto_zero"
+      ],
+      "definitions": [
+        "KdV.pastPart",
+        "KdV.bodyState"
+      ]
+    },
+    "KdV.Control.PrehistoryFamily": {
+      "source": "KdV/Control/PrehistoryFamily.lean",
+      "sha256": "ff1d9232af8caa6ac74e2ee911cca5cc0259f5770e450e7eb93683334b722f1d",
+      "imports": [
+        "KdV.Control.PrehistoryJets"
+      ],
+      "theorems": [
+        "KdV.testFamily_derivative",
+        "KdV.testFamily_kdv",
+        "KdV.initialJet_family_smooth",
+        "KdV.initialJet_zero_input",
+        "KdV.prepCut_smooth",
+        "KdV.prepCut_plateau",
+        "KdV.prepCut_off"
+      ],
+      "definitions": [
+        "KdV.testFamily",
+        "KdV.prepCut"
+      ]
+    },
+    "KdV.Control.PrehistoryJets": {
+      "source": "KdV/Control/PrehistoryJets.lean",
+      "sha256": "294af87c6ab887e65620c8d1413991a98a6b3604a5f7c47a2cfadda1b134d498",
+      "imports": [
+        "KdV.Control.CompatibilityData"
+      ],
+      "theorems": [
+        "KdV.initialJet_recurrence",
+        "KdV.timePoly_derivatives",
+        "KdV.prehistory_residual_derivatives",
+        "KdV.prehistory_residual_matching"
+      ],
+      "definitions": [
+        "KdV.timePoly",
+        "KdV.timePoly₁",
+        "KdV.timePoly₂",
+        "KdV.prehistoryResidual",
+        "KdV.prehistoryResidual₁",
+        "KdV.prehistoryResidual₂"
+      ]
+    },
+    "KdV.Control.PreparationRadius": {
+      "source": "KdV/Control/PreparationRadius.lean",
+      "sha256": "ca21bbb333f22f9caefb7ac602ba8f22ba5c1592a4ea5137cb64651e5150cfe9",
+      "imports": [
+        "KdV.Control.PreparedEnergy",
+        "KdV.Control.MotherTrajectory"
+      ],
+      "theorems": [
+        "KdV.testState_smul",
+        "KdV.prepared_mother_radius"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.PreparedEnergy": {
+      "source": "KdV/Control/PreparedEnergy.lean",
+      "sha256": "f0f42f6e7eadc1719e872e4f5245d846618ff4b8771922a49373cb021ed76720",
+      "imports": [
+        "KdV.Control.PreparedTraces",
+        "KdV.Control.PreparedTrajectory",
+        "KdV.Control.MotherControl",
+        "KdV.Control.EnergyTimeRegularity"
+      ],
+      "theorems": [
+        "KdV.preparedGrad_cont",
+        "KdV.preparedEnergy_small",
+        "KdV.prepared_mother_prefix"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.PreparedField": {
+      "source": "KdV/Control/PreparedField.lean",
+      "sha256": "9f87dc9467b284fe601c19f833e1274354f80d123be3c6bb72acb75be0d1b20e",
+      "imports": [
+        "KdV.Control.PrehistoryFamily",
+        "KdV.Moment.PaperDerivative"
+      ],
+      "theorems": [
+        "KdV.prepJet_smooth",
+        "KdV.prepared_smooth",
+        "KdV.prepPolynomial_space",
+        "KdV.preparedJet_space",
+        "KdV.prepared_time",
+        "KdV.preparedBody_smooth"
+      ],
+      "definitions": [
+        "KdV.prepJet",
+        "KdV.prepPolynomial",
+        "KdV.prepPolynomial₁",
+        "KdV.preparedJet",
+        "KdV.preparedDt",
+        "KdV.preparedField",
+        "KdV.preparedBody"
+      ]
+    },
+    "KdV.Control.PreparedForcing": {
+      "source": "KdV/Control/PreparedForcing.lean",
+      "sha256": "f0d787dd75ac9b2754eea92e2f93ee14c70216260644bc85c9a72d1d8b2b9198",
+      "imports": [
+        "KdV.Control.PastForcing",
+        "KdV.Control.PreparedTraces"
+      ],
+      "theorems": [
+        "KdV.preparedFullForce_cont",
+        "KdV.preparedFullForce_ae",
+        "KdV.preparedPastForce_C2",
+        "KdV.preparedPastForce_eq",
+        "KdV.preparedPastForce_early",
+        "KdV.preparedPastForce_late",
+        "KdV.preparedForces_tendsto_zero",
+        "KdV.preparedFullForcing_ae",
+        "KdV.preparedPastForce_ae_of_le"
+      ],
+      "definitions": [
+        "KdV.preparedFullForce",
+        "KdV.preparedPastForce",
+        "KdV.preparedFullForcing"
+      ]
+    },
+    "KdV.Control.PreparedJoin": {
+      "source": "KdV/Control/PreparedJoin.lean",
+      "sha256": "186148882250e72696f2a30541b12920fef7a850e990e9c93c05931b42acebf2",
+      "imports": [
+        "KdV.Control.PreparedField",
+        "KdV.Control.ClassicalProfiles",
+        "KdV.Control.PreparedTrajectory"
+      ],
+      "theorems": [
+        "KdV.fieldState_time_derivative",
+        "KdV.preparedState_at_join",
+        "KdV.left_history_of_prefix"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.PreparedTraces": {
+      "source": "KdV/Control/PreparedTraces.lean",
+      "sha256": "88955788f90e91db6ef550cffd56df52a88be9d2059e3c2dd14835b21471ca5f",
+      "imports": [
+        "KdV.Control.PreparedField"
+      ],
+      "theorems": [
+        "KdV.prepCut_flat",
+        "KdV.prepCut_outside",
+        "KdV.prepared_spatial_boundary",
+        "KdV.prepared_off",
+        "KdV.prepared_join",
+        "KdV.prepared_zero_amplitude",
+        "KdV.preparedBody_join_jets"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.PreparedTrajectory": {
+      "source": "KdV/Control/PreparedTrajectory.lean",
+      "sha256": "e9a7a0ae6532b5823894cb11ca7aa2d1ac2ae63a8a68d1cb86032b8950d90049",
+      "imports": [
+        "KdV.Control.ManufacturedEnergy",
+        "KdV.Control.ForcedPrefix",
+        "KdV.Control.TranslatedData"
+      ],
+      "theorems": [
+        "KdV.classicalEnergyPair_zero",
+        "KdV.classicalEnergyPair_small_amplitude",
+        "KdV.LinearNeumannResponse.prepared_prefix_agreement",
+        "KdV.shiftedInput_contDiff",
+        "KdV.LinearNeumannResponse.shiftedTrajectory_contDiffAt"
+      ],
+      "definitions": [
+        "KdV.shiftedInput"
+      ]
+    },
+    "KdV.Control.Primitive": {
+      "source": "KdV/Control/Primitive.lean",
+      "sha256": "b3ea9ce32d964317067b78b1c6c98725ed4dc5bbdf74a7dd783c5e7a9950ff7e",
+      "imports": [
+        "KdV.Control.WeakProduct"
+      ],
+      "theorems": [
+        "KdV.profile_memLp",
+        "KdV.integralAt_eq",
+        "KdV.profileToLp_ae",
+        "KdV.primitiveCLM_ae",
+        "KdV.dirichletSlice_iff"
+      ],
+      "definitions": [
+        "KdV.OnSegment",
+        "KdV.flattenProfile",
+        "KdV.profileToLp",
+        "KdV.integralAt",
+        "KdV.primitiveProfileCLM",
+        "KdV.primitiveCLM",
+        "KdV.rightTraceCLM"
+      ]
+    },
+    "KdV.Control.QuadraticFlow": {
+      "source": "KdV/Control/QuadraticFlow.lean",
+      "sha256": "ed52a75eb67b2f0c4533543c17d3fefe7b8dc912f6d77b42cca833761fd91c5d",
+      "imports": [],
+      "theorems": [
+        "KdV.quadratic_difference",
+        "KdV.exists_quadratic_solution",
+        "KdV.stable_quadratic_solution"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.QuadraticSmooth": {
+      "source": "KdV/Control/QuadraticSmooth.lean",
+      "sha256": "7d81ceb2fc0b3702d11fbe5d428d69a60d35cd8406012c73f392c83dfaadbfa7",
+      "imports": [
+        "KdV.Control.QuadraticFlow"
+      ],
+      "theorems": [
+        "KdV.quadraticTangent_bound",
+        "KdV.quadraticResidual_deriv",
+        "KdV.quadraticResidual_smooth",
+        "KdV.quadratic_mild_contDiffAt",
+        "KdV.quadratic_branch_contDiffAt"
+      ],
+      "definitions": [
+        "KdV.quadraticResidual",
+        "KdV.quadraticTangent",
+        "KdV.quadraticLinearization"
+      ]
+    },
+    "KdV.Control.RegularLinearOrbit": {
+      "source": "KdV/Control/RegularLinearOrbit.lean",
+      "sha256": "0a00d229af2d9a96f81de0d45d964be346cefa2430d319aef67a6f068510a9fd",
+      "imports": [
+        "KdV.Control.SmoothForcing",
+        "KdV.Control.ClassicalProfiles"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.evolved_graph"
+      ],
+      "definitions": [
+        "KdV.RegularLinearOrbit",
+        "KdV.RegularLinearOrbit.add",
+        "KdV.ShiftFamily.initialOrbit",
+        "KdV.ShiftFamily.forcingOrbit"
+      ]
+    },
+    "KdV.Control.RegularSourceData": {
+      "source": "KdV/Control/RegularSourceData.lean",
+      "sha256": "42f61694756093acb782fa6d94359ec6c95a2d2a04ca9adff17ad3de401fdaaf",
+      "imports": [
+        "KdV.Control.NeumannLifting"
+      ],
+      "theorems": [],
+      "definitions": [
+        "KdV.RegularSourceData",
+        "KdV.RegularSourceData.zero",
+        "KdV.RegularSourceData.tensor",
+        "KdV.RegularSourceData.add",
+        "KdV.boundarySourceData"
+      ]
+    },
+    "KdV.Control.RestrictionNorm": {
+      "source": "KdV/Control/RestrictionNorm.lean",
+      "sha256": "c6b8ac50c69b0ba8138e0cb9768ea2bb5633ff60d8c5882a7555411174e4958d",
+      "imports": [
+        "KdV.Control.Spaces"
+      ],
+      "theorems": [
+        "KdV.le_fourierWeight",
+        "KdV.norm_le_extension",
+        "KdV.norm_le_restrictionNorm"
+      ],
+      "definitions": [
+        "KdV.WholeL2",
+        "KdV.fourierWeight",
+        "KdV.extensionNorms",
+        "KdV.restrictionNorm"
+      ]
+    },
+    "KdV.Control.SecondEnergyJet": {
+      "source": "KdV/Control/SecondEnergyJet.lean",
+      "sha256": "3d957f74a3bb44b4a91873d4ebbbe74c2e25a5135afba1f27b5ea031724ebe15",
+      "imports": [
+        "KdV.Control.EnergyTimeRegularity",
+        "KdV.Control.NeumannLifting",
+        "KdV.Control.SpaceTimeProduct"
+      ],
+      "theorems": [
+        "KdV.SecondEnergyJet.p_cont",
+        "KdV.SecondEnergyJet.r_cont",
+        "KdV.SecondEnergyJet.p_slice",
+        "KdV.SecondEnergyJet.r_slice",
+        "KdV.SecondEnergyJet.p_time",
+        "KdV.SecondEnergyJet.val_cont",
+        "KdV.SecondEnergyJet.vel_cont",
+        "KdV.SecondEnergyJet.val_ae",
+        "KdV.SecondEnergyJet.vel_ae",
+        "KdV.SecondEnergyJet.val_time",
+        "KdV.SecondEnergyJet.ellipticRhs_cont"
+      ],
+      "definitions": [
+        "KdV.SecondEnergyJet",
+        "KdV.SecondEnergyJet.p",
+        "KdV.SecondEnergyJet.r",
+        "KdV.SecondEnergyJet.val",
+        "KdV.SecondEnergyJet.vel",
+        "KdV.SecondEnergyJet.ellipticRhs",
+        "KdV.SecondEnergyJet.ControlledGraph"
+      ]
+    },
+    "KdV.Control.ShiftedTrajectory": {
+      "source": "KdV/Control/ShiftedTrajectory.lean",
+      "sha256": "e05b906008028b05fdfe351c4d9be67590dfb4a7a8b44f6cf7f517ef745fb330",
+      "imports": [
+        "KdV.Control.PreparedTrajectory",
+        "KdV.Control.LocalTranslation",
+        "KdV.Control.EnergyTimeRegularity"
+      ],
+      "theorems": [
+        "KdV.LinearNeumannResponse.shiftedTrajectory_translation"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.SmallData": {
+      "source": "KdV/Control/SmallData.lean",
+      "sha256": "a59a38db58e68cece063862d605ac183a0adff3e47d37e71cb338aacb041ef52",
+      "imports": [],
+      "theorems": [
+        "KdV.uniform_small_radii",
+        "KdV.absorb_lipschitz"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.SmoothForcing": {
+      "source": "KdV/Control/SmoothForcing.lean",
+      "sha256": "3956aa725c3eb3ad8168489c16dd2bdaaa6db0d701a6408673fb0e9c18fddbe5",
+      "imports": [
+        "KdV.Control.HomogeneousGenerator",
+        "KdV.Moment.Balance"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.orbitExtension_cont",
+        "KdV.ShiftFamily.orbitExtension_eq",
+        "KdV.ShiftFamily.forcedOrbit_deriv",
+        "KdV.ShiftFamily.forcedOrbit_initial",
+        "KdV.ShiftFamily.forcedOrbit_graph"
+      ],
+      "definitions": [
+        "KdV.ShiftFamily.orbitExtension",
+        "KdV.ShiftFamily.forcedOrbit"
+      ]
+    },
+    "KdV.Control.SmoothLinearExtension": {
+      "source": "KdV/Control/SmoothLinearExtension.lean",
+      "sha256": "b2271efa5c56a8052333ace4372e85401c713dc34bea47b416c1088b0ce2195c",
+      "imports": [
+        "KdV.Control.ForcingDensity",
+        "KdV.Control.ClassicalForcedWeak"
+      ],
+      "theorems": [
+        "KdV.ClassicalNeumannRep.weak",
+        "KdV.ClassicalNeumannRep.bound",
+        "KdV.ClassicalNeumannRep.unique",
+        "KdV.forced_dirichlet_slice",
+        "KdV.classicalNeumannRep_of_field",
+        "KdV.boundedSolverOfCompatibleExistence"
+      ],
+      "definitions": [
+        "KdV.ClassicalNeumannRep",
+        "KdV.ClassicalNeumannRep.add",
+        "KdV.ClassicalNeumannRep.smul",
+        "KdV.compatibleData"
+      ]
+    },
+    "KdV.Control.SobolevRepresentative": {
+      "source": "KdV/Control/SobolevRepresentative.lean",
+      "sha256": "868288cbb8a8b4930269f9c18eac621271c810254c1bb147419e0053a00694e5",
+      "imports": [
+        "KdV.Operator.SobolevDomain",
+        "KdV.Control.Primitive",
+        "KdV.Lift.Profiles"
+      ],
+      "theorems": [
+        "KdV.sobolevProfile_ae",
+        "KdV.sobolevProfile_spatial",
+        "KdV.sobolevProfile_joint",
+        "KdV.sobolevProfile_time"
+      ],
+      "definitions": [
+        "KdV.sobolevProfile"
+      ]
+    },
+    "KdV.Control.SourceCausality": {
+      "source": "KdV/Control/SourceCausality.lean",
+      "sha256": "3a712b385e62feb19d47a109384862d198b827da972648251f183a6d482057c7",
+      "imports": [
+        "KdV.Control.WeakEnergyUnique",
+        "KdV.Control.NeumannCausality"
+      ],
+      "theorems": [
+        "KdV.forcedWeak_prefix_tests",
+        "KdV.forcedWeak_zero_prefix",
+        "KdV.LinearNeumannResponse.source_prefix_eq",
+        "KdV.LinearNeumannResponse.causal_of_critical"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.SpaceTimeProduct": {
+      "source": "KdV/Control/SpaceTimeProduct.lean",
+      "sha256": "a4bf462139df42de2c6b77825c9c4a6ede41970862c05e08d8182f7b072e2742",
+      "imports": [
+        "KdV.Control.EnergySpace"
+      ],
+      "theorems": [
+        "KdV.memLp_primitive_product",
+        "KdV.primitiveProduct_ae",
+        "KdV.primitiveProduct_bound",
+        "KdV.spatialProductCLM_norm",
+        "KdV.spaceTimeProductCLM_norm",
+        "KdV.spaceTime_product",
+        "KdV.energyProductCLM_bound",
+        "KdV.energyProductCLM_norm",
+        "KdV.energyProductCLM_ae"
+      ],
+      "definitions": [
+        "KdV.primitiveProduct",
+        "KdV.primitiveProductLinear",
+        "KdV.spatialProductCLM",
+        "KdV.spaceTimeProductCLM",
+        "KdV.energyGradient",
+        "KdV.energyProductCLM"
+      ]
+    },
+    "KdV.Control.Spaces": {
+      "source": "KdV/Control/Spaces.lean",
+      "sha256": "ece8c526e5f6ac82c7316abc6a0f5f5e1575476fa6fd560362793f3347625288",
+      "imports": [],
+      "theorems": [
+        "KdV.smooth_memLp"
+      ],
+      "definitions": [
+        "KdV.intervalOpen",
+        "KdV.intervalMeasure",
+        "KdV.IntervalL2",
+        "KdV.SmoothInput",
+        "KdV.smoothSubspace"
+      ]
+    },
+    "KdV.Control.TestOperator": {
+      "source": "KdV/Control/TestOperator.lean",
+      "sha256": "74af4a19ff5edf477eb492ca8a11d0f1288daaff4a9cd33315c036ae7d0eca93",
+      "imports": [
+        "KdV.Control.Spaces"
+      ],
+      "theorems": [
+        "KdV.testKdV_apply",
+        "KdV.test_iterate_boundary"
+      ],
+      "definitions": [
+        "KdV.testDerivative",
+        "KdV.testKdV"
+      ]
+    },
+    "KdV.Control.TimeDelay": {
+      "source": "KdV/Control/TimeDelay.lean",
+      "sha256": "a99313a96c72b7a24c98582ea102493bc58a76b943303e5cace98dcedf28e2fd",
+      "imports": [
+        "KdV.Control.ZeroExtension",
+        "KdV.Control.WeakEnergyUnique"
+      ],
+      "theorems": [
+        "KdV.rightShift_measure",
+        "KdV.rightShift_ae_transfer",
+        "KdV.rightShift_memLp",
+        "KdV.rightShiftLp_ae",
+        "KdV.rightShiftLp_norm_le",
+        "KdV.rightShiftLp_sub",
+        "KdV.rightShift_continuousOn",
+        "KdV.rightShift_integral",
+        "KdV.integral_prefix_of_tail_zero"
+      ],
+      "definitions": [
+        "KdV.rightShift",
+        "KdV.rightShiftLp"
+      ]
+    },
+    "KdV.Control.TranslatedData": {
+      "source": "KdV/Control/TranslatedData.lean",
+      "sha256": "d1ea196c7c0e80e93b6ddaf957a2c11eeec052ff8a1615a956e03c7aa99c41bc",
+      "imports": [
+        "KdV.Control.EnergySpace",
+        "KdV.Lift.Profiles"
+      ],
+      "theorems": [
+        "KdV.segmentLpCLM_ae",
+        "KdV.shiftedProfile_cont",
+        "KdV.shiftedProfile_hasDerivAt",
+        "KdV.shiftedProfile_contDiff",
+        "KdV.shiftedLp_ae",
+        "KdV.shiftedLp_contDiff",
+        "KdV.shiftedLp_smooth"
+      ],
+      "definitions": [
+        "KdV.segmentLpCLM",
+        "KdV.shiftedProfile",
+        "KdV.shiftedLp"
+      ]
+    },
+    "KdV.Control.TranslationJet": {
+      "source": "KdV/Control/TranslationJet.lean",
+      "sha256": "e878ef8ab197d574022d1dc2532efdd362c1db36d0db3a8f0a3b667e84b79e46",
+      "imports": [
+        "KdV.Control.EnergyTranslation"
+      ],
+      "theorems": [
+        "KdV.parameter_translation_derivatives",
+        "KdV.translatedEnergy_initial",
+        "KdV.translated_initial_velocity"
+      ],
+      "definitions": [
+        "KdV.translatedSecondJet"
+      ]
+    },
+    "KdV.Control.UnrestrictedProduct": {
+      "source": "KdV/Control/UnrestrictedProduct.lean",
+      "sha256": "53b4419c47da99d5fd0f30827189e79cbecec30f1044eeec97c94c6cc07409eb",
+      "imports": [
+        "KdV.Control.NonlinearNeumann",
+        "KdV.Control.SobolevRepresentative"
+      ],
+      "theorems": [
+        "KdV.weakSliceProduct_ae",
+        "KdV.weakPair_memLp",
+        "KdV.weakH1Product_ae",
+        "KdV.weakH1Product_bound",
+        "KdV.weakIdentity_iff_forced_of_h1"
+      ],
+      "definitions": [
+        "KdV.weakSliceConstant",
+        "KdV.weakSliceProduct",
+        "KdV.weakH1Product"
+      ]
+    },
+    "KdV.Control.WeakDerivativeGraph": {
+      "source": "KdV/Control/WeakDerivativeGraph.lean",
+      "sha256": "ba9f79a441c1a874b63a8df4883f8fa25eb446cbb1627e6194fea605305a7b0a",
+      "imports": [
+        "KdV.Control.SobolevRepresentative"
+      ],
+      "theorems": [
+        "KdV.weakDeriv_iff_residual",
+        "KdV.weakDeriv_curve_derivative",
+        "KdV.bounded_weakDerivative"
+      ],
+      "definitions": [
+        "KdV.sobolevResidual"
+      ]
+    },
+    "KdV.Control.WeakElliptic": {
+      "source": "KdV/Control/WeakElliptic.lean",
+      "sha256": "576d79202a96ec1a2f95514675f5fac4096df416c3eca98798aba81d496940f5",
+      "imports": [
+        "KdV.Control.KernelResidual",
+        "KdV.Control.SecondEnergyJet"
+      ],
+      "theorems": [
+        "KdV.AdjointKernel.shape_green",
+        "KdV.forcedWeak_elliptic_slice",
+        "KdV.SecondEnergyJet.controlledGraph_of_weak"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.WeakEnergyUnique": {
+      "source": "KdV/Control/WeakEnergyUnique.lean",
+      "sha256": "5605cd572dc746ecacf00d276cb9a5741f855eec5affbfe51349d5df7e2080c9",
+      "imports": [
+        "KdV.Control.LinearWeakUniqueness",
+        "KdV.Control.DenseLinearResponse"
+      ],
+      "theorems": [
+        "KdV.DirichletSlice.gradient_unique",
+        "KdV.energy_eq_of_profile_eq",
+        "KdV.forcedWeak_energy_sub",
+        "KdV.forcedWeak_energy_unique"
+      ],
+      "definitions": [
+        "KdV.responseOfCriticalEnergySolver"
+      ]
+    },
+    "KdV.Control.WeakEquation": {
+      "source": "KdV/Control/WeakEquation.lean",
+      "sha256": "e46fdc3c551700642555aa1c82d0ad9130dc59bd33ab75cf18ee25e8850ccda4",
+      "imports": [
+        "KdV.Control.Spaces"
+      ],
+      "theorems": [],
+      "definitions": [
+        "KdV.DirichletSlice",
+        "KdV.SpaceTimeField",
+        "KdV.dtField",
+        "KdV.dxField",
+        "KdV.AdjointTest",
+        "KdV.WeakIdentity",
+        "KdV.EnergySolution"
+      ]
+    },
+    "KdV.Control.WeakLimit": {
+      "source": "KdV/Control/WeakLimit.lean",
+      "sha256": "204033e82c907a523680eb58c290180303b9d03230c657524188ab48d92306b6",
+      "imports": [
+        "KdV.Control.NonlinearNeumann",
+        "KdV.Control.ClassicalProfiles",
+        "KdV.Control.AdjointDerivatives"
+      ],
+      "theorems": [
+        "KdV.clampField_cont",
+        "KdV.rectState_cont",
+        "KdV.rectState_ae",
+        "KdV.segment_memLp",
+        "KdV.intervalInner_eq",
+        "KdV.interval_mul_integrable",
+        "KdV.rectPairing",
+        "KdV.testResidual_eq_clm",
+        "KdV.testResidual_cont"
+      ],
+      "definitions": [
+        "KdV.clampField",
+        "KdV.rectState",
+        "KdV.LinearInput",
+        "KdV.testResidual"
+      ]
+    },
+    "KdV.Control.WeakProduct": {
+      "source": "KdV/Control/WeakProduct.lean",
+      "sha256": "d75605789780436994387c0be57fe3e32bcc3222f56d83a16f080c435adc13d6",
+      "imports": [
+        "KdV.Control.WeakEquation"
+      ],
+      "theorems": [
+        "KdV.primitive_l2_bound",
+        "KdV.dirichlet_linf_bound",
+        "KdV.weak_slice_product"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.WeakRestriction": {
+      "source": "KdV/Control/WeakRestriction.lean",
+      "sha256": "e6b2bfaee3096228f8824d2472450239bb947ce789d5c87843fffd60f1053972",
+      "imports": [
+        "KdV.Control.EnergyTranslation",
+        "KdV.Control.DelayWeak"
+      ],
+      "theorems": [
+        "KdV.forcedWeak_restrict_translate"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.WeakTraceUniqueness": {
+      "source": "KdV/Control/WeakTraceUniqueness.lean",
+      "sha256": "6859983e5c0f563b9bdfb0678fcd52283c6f5b92f9a1eb550a0ec3b804c1d968",
+      "imports": [
+        "KdV.Control.KernelResidual",
+        "KdV.Control.AdjointHigher",
+        "KdV.Control.EllipticRegularity"
+      ],
+      "theorems": [
+        "KdV.forcedWeak_sub_curves",
+        "KdV.forcedWeak_zero_initial",
+        "KdV.forcedWeak_unique_curves"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.Yosida": {
+      "source": "KdV/Control/Yosida.lean",
+      "sha256": "3e2de6d568c5538373ca3e699bf7f5d64c9c13f71410ce3ec7393ba837004075",
+      "imports": [
+        "KdV.Operator.Balakrishnan"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.yosida_pair",
+        "KdV.ShiftFamily.yosida_accretive",
+        "KdV.ShiftFamily.yosida_on_domain",
+        "KdV.ShiftFamily.yosida_deriv",
+        "KdV.ShiftFamily.yosida_contraction"
+      ],
+      "definitions": [
+        "KdV.ShiftFamily.yosida",
+        "KdV.ShiftFamily.yosidaEvolution"
+      ]
+    },
+    "KdV.Control.YosidaLimit": {
+      "source": "KdV/Control/YosidaLimit.lean",
+      "sha256": "5a88a219c10aa6d63e8a493cf4e09f1562970802bea3d6fbe320d29fe54181fe",
+      "imports": [
+        "KdV.Control.Yosida"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.yosida_velocity",
+        "KdV.ShiftFamily.yosida_comparison"
+      ],
+      "definitions": []
+    },
+    "KdV.Control.ZeroExtension": {
+      "source": "KdV/Control/ZeroExtension.lean",
+      "sha256": "44445dcc77eb31e6201fa5ff34ff67be45e7c79b4513e43fc1a280ebd1fecc87",
+      "imports": [
+        "KdV.Control.Spaces"
+      ],
+      "theorems": [
+        "KdV.nested_interval_measure",
+        "KdV.zeroExtend_mem",
+        "KdV.norm_zeroExtend",
+        "KdV.zeroExtend_agrees"
+      ],
+      "definitions": [
+        "KdV.zeroExtend"
+      ]
+    },
+    "KdV.Estimates.Initial": {
+      "source": "KdV/Estimates/Initial.lean",
+      "sha256": "213c6d63e4623267dcd7e52e9cade9bbda7333639d3c49ba6a47a38b563b7101",
+      "imports": [],
+      "theorems": [
+        "KdV.Estimates.young_square",
+        "KdV.Estimates.affine_perturbation",
+        "KdV.Estimates.curvature_loss",
+        "KdV.Estimates.initial_moment",
+        "KdV.Estimates.initial_five"
+      ],
+      "definitions": []
+    },
+    "KdV.Estimates.InitialSpatial": {
+      "source": "KdV/Estimates/InitialSpatial.lean",
+      "sha256": "cc544e6776342e1bfce9d5ed5c8541893f2acbb0947278876b554556e15a5a42",
+      "imports": [
+        "KdV.Estimates.TerminalSpatial",
+        "KdV.Estimates.Initial",
+        "KdV.Positivity.Affine",
+        "KdV.Positivity.Coercive"
+      ],
+      "theorems": [
+        "KdV.Estimates.perturb_point",
+        "KdV.Estimates.quadratic_near_affine",
+        "KdV.Estimates.initial_linear_pairing",
+        "KdV.Estimates.curvature_initial",
+        "KdV.Estimates.initial_spatial"
+      ],
+      "definitions": [
+        "KdV.Estimates.initialLoss"
+      ]
+    },
+    "KdV.Estimates.IntegralBounds": {
+      "source": "KdV/Estimates/IntegralBounds.lean",
+      "sha256": "9a7539b26ebe27acbaece32e64c2b6c7de490fa62df3bf106a81314c219a973a",
+      "imports": [],
+      "theorems": [
+        "KdV.Estimates.integral_product_square",
+        "KdV.Estimates.L1_square_le_L2_square"
+      ],
+      "definitions": []
+    },
+    "KdV.Estimates.ModeWeights": {
+      "source": "KdV/Estimates/ModeWeights.lean",
+      "sha256": "a816e4db2ef06567b7a97ad420ac802f362b2f9933e00551f4cac240eb9c59a0",
+      "imports": [
+        "KdV.Paper.ModeData",
+        "KdV.Moment.PaperDerivative"
+      ],
+      "theorems": [
+        "KdV.ModeSetup.jet_cont",
+        "KdV.ModeSetup.jet_x",
+        "KdV.ModeSetup.time_jet",
+        "KdV.ModeSetup.weight_bound",
+        "KdV.ModeSetup.boundary_pair_nonneg"
+      ],
+      "definitions": [
+        "KdV.ModeSetup.jet",
+        "KdV.ModeSetup.curvatureField"
+      ]
+    },
+    "KdV.Estimates.Monotone": {
+      "source": "KdV/Estimates/Monotone.lean",
+      "sha256": "38a6518fddf462ade665680c74ada226dcd32825f7a83a36be84685b25600fcb",
+      "imports": [],
+      "theorems": [
+        "KdV.Estimates.moment_derivative_nonneg",
+        "KdV.Estimates.moment_endpoint"
+      ],
+      "definitions": []
+    },
+    "KdV.Estimates.SmoothMoment": {
+      "source": "KdV/Estimates/SmoothMoment.lean",
+      "sha256": "68ade1a0ae14e1d80f9f36ba1b3f60b46b61f4496693fa7f2387ecfd67caa668",
+      "imports": [
+        "KdV.Estimates.InitialSpatial",
+        "KdV.Estimates.ModeWeights",
+        "KdV.Estimates.Monotone"
+      ],
+      "theorems": [
+        "KdV.Estimates.spatialL2_eq_norm",
+        "KdV.Estimates.smooth_moment"
+      ],
+      "definitions": [
+        "KdV.Estimates.LiftData"
+      ]
+    },
+    "KdV.Estimates.Sobolev": {
+      "source": "KdV/Estimates/Sobolev.lean",
+      "sha256": "3e65f26f251cce35fb8f02207040c39a22829782d3012be10867f613dcc09995",
+      "imports": [
+        "KdV.Estimates.IntegralBounds"
+      ],
+      "theorems": [
+        "KdV.Estimates.spatialL2_sq",
+        "KdV.Estimates.integral_abs_product_bound",
+        "KdV.Estimates.integral_abs_bound",
+        "KdV.Estimates.sobolev_interval",
+        "KdV.Estimates.cubic_error"
+      ],
+      "definitions": [
+        "KdV.Estimates.spatialL2",
+        "KdV.Estimates.spatialH1"
+      ]
+    },
+    "KdV.Estimates.Taylor": {
+      "source": "KdV/Estimates/Taylor.lean",
+      "sha256": "a25256b13e5dad7a7043287cf4554b67236e0b4e5091be6f26e1cfd58e48550d",
+      "imports": [],
+      "theorems": [
+        "KdV.Estimates.taylor_left",
+        "KdV.Estimates.taylor_left_bound"
+      ],
+      "definitions": []
+    },
+    "KdV.Estimates.Terminal": {
+      "source": "KdV/Estimates/Terminal.lean",
+      "sha256": "79a5ea03dc2f511dfc16be4072208b3d8e4ce1c94d4e6d38d92535a7bca45a08",
+      "imports": [],
+      "theorems": [
+        "KdV.Estimates.absorb_terminal",
+        "KdV.Estimates.terminal_moment",
+        "KdV.Estimates.terminal_lower_bound"
+      ],
+      "definitions": []
+    },
+    "KdV.Estimates.TerminalSpatial": {
+      "source": "KdV/Estimates/TerminalSpatial.lean",
+      "sha256": "d9fc0799e72c51e17565d317cf42e345851496755178cd6e4407d07af5be252a",
+      "imports": [
+        "KdV.Estimates.Sobolev",
+        "KdV.Estimates.Taylor",
+        "KdV.Estimates.Terminal"
+      ],
+      "theorems": [
+        "KdV.Estimates.terminal_spatial"
+      ],
+      "definitions": [
+        "KdV.Estimates.moment"
+      ]
+    },
+    "KdV.Lift.CauchySystems": {
+      "source": "KdV/Lift/CauchySystems.lean",
+      "sha256": "2c2e82403f8c9a37504baf31c062cc935a39d3d9e0761968cc2c3c78a02804fa",
+      "imports": [
+        "KdV.Lift.IntervalODE"
+      ],
+      "theorems": [
+        "KdV.Lift.affine_segment",
+        "KdV.Lift.spatial_cauchy_system",
+        "KdV.Lift.temporal_cauchy_system"
+      ],
+      "definitions": []
+    },
+    "KdV.Lift.ClassicalJets": {
+      "source": "KdV/Lift/ClassicalJets.lean",
+      "sha256": "ca94082df0456c4d12d9537c4f531227eddbb1b4aae9228dce5210cfa84c0636",
+      "imports": [
+        "KdV.Lift.Extension",
+        "KdV.Moment.PaperDerivative"
+      ],
+      "theorems": [],
+      "definitions": [
+        "KdV.Lift.classicalFieldFromJets"
+      ]
+    },
+    "KdV.Lift.ClassicalLift": {
+      "source": "KdV/Lift/ClassicalLift.lean",
+      "sha256": "4070c4e056ce329ccc33e7371b9870c0ab632d97dd9bd1fbc68636ee5579ef6b",
+      "imports": [
+        "KdV.Lift.SpatialFamily",
+        "KdV.Lift.TerminalData",
+        "KdV.Lift.ClassicalJets",
+        "KdV.Lift.Defect"
+      ],
+      "theorems": [
+        "KdV.Lift.classical_lift_exists"
+      ],
+      "definitions": [
+        "KdV.Lift.ClassicalSource"
+      ]
+    },
+    "KdV.Lift.Compatibility": {
+      "source": "KdV/Lift/Compatibility.lean",
+      "sha256": "4444071826080db035a083951221dfb4c121399eb90ea5bfa5a9d5d1717940c1",
+      "imports": [],
+      "theorems": [
+        "KdV.Lift.spatial_relation_derivative",
+        "KdV.Lift.defect_derivative",
+        "KdV.Lift.defect_second_derivative",
+        "KdV.Lift.compatibility_identity",
+        "KdV.Lift.zero_left_cauchy"
+      ],
+      "definitions": [
+        "KdV.Lift.defect",
+        "KdV.Lift.defectX"
+      ]
+    },
+    "KdV.Lift.CylinderExtension": {
+      "source": "KdV/Lift/CylinderExtension.lean",
+      "sha256": "dc78d9bebd5e0674bb098a75e7f76f116e41124386177fa751a6f24b4b423457",
+      "imports": [
+        "KdV.Lift.Reflection",
+        "KdV.Lift.ClassicalLift"
+      ],
+      "theorems": [
+        "KdV.Lift.rectExtend_eq",
+        "KdV.Lift.rectTimeRate_eq",
+        "KdV.Lift.rectExtend_continuous",
+        "KdV.Lift.rectTimeRate_continuous",
+        "KdV.Lift.rectExtend_time",
+        "KdV.Lift.rectExtend_space"
+      ],
+      "definitions": [
+        "KdV.Lift.CylinderSource",
+        "KdV.Lift.rectExtend",
+        "KdV.Lift.rectTimeRate",
+        "KdV.Lift.CylinderSource.extend",
+        "KdV.Lift.ClassicalSource.restrict"
+      ]
+    },
+    "KdV.Lift.Defect": {
+      "source": "KdV/Lift/Defect.lean",
+      "sha256": "6386828b78fde5b1b26522e372371fb958efb61ddf328a2bb6e170b473808ddd",
+      "imports": [
+        "KdV.Lift.Compatibility",
+        "KdV.Lift.Uniqueness"
+      ],
+      "theorems": [
+        "KdV.Lift.defect_vanishes"
+      ],
+      "definitions": []
+    },
+    "KdV.Lift.Extension": {
+      "source": "KdV/Lift/Extension.lean",
+      "sha256": "65d63e75a290efd913840cfd6886224de86b88b4faab128a2a3ea23edb6cece3",
+      "imports": [
+        "KdV.Lift.Profiles"
+      ],
+      "theorems": [
+        "KdV.Lift.tangentExtend_eq",
+        "KdV.Lift.tangentExtend_derivative",
+        "KdV.Lift.tangentExtend_joint"
+      ],
+      "definitions": [
+        "KdV.Lift.tangentExtend"
+      ]
+    },
+    "KdV.Lift.IntervalODE": {
+      "source": "KdV/Lift/IntervalODE.lean",
+      "sha256": "3af5ac9751d97ff50d014fa976c64a2e4251ac98da84bd740c287671ab3e23dc",
+      "imports": [],
+      "theorems": [
+        "KdV.Lift.join_segment_solutions",
+        "KdV.Lift.bounded_lipschitz_segment"
+      ],
+      "definitions": [
+        "KdV.Lift.IsSegmentSolution"
+      ]
+    },
+    "KdV.Lift.Nonlinear": {
+      "source": "KdV/Lift/Nonlinear.lean",
+      "sha256": "9a64b589c127f8119eb04e42cd7773862190f49165092b1a899c216814c2b89a",
+      "imports": [],
+      "theorems": [
+        "KdV.Lift.lifted_derivative",
+        "KdV.Lift.lifted_second",
+        "KdV.Lift.lifted_third",
+        "KdV.Lift.airylift_of_lax",
+        "KdV.Lift.nonlinear_identity"
+      ],
+      "definitions": [
+        "KdV.Lift.lifted"
+      ]
+    },
+    "KdV.Lift.ProfileEquation": {
+      "source": "KdV/Lift/ProfileEquation.lean",
+      "sha256": "ab43ea2ba4314c611e5b77c5acbb92e264487ceb52685d3f46fb8de4f56dca42",
+      "imports": [
+        "KdV.Lift.Sensitivity"
+      ],
+      "theorems": [
+        "KdV.Lift.affine_profile_equations"
+      ],
+      "definitions": []
+    },
+    "KdV.Lift.Profiles": {
+      "source": "KdV/Lift/Profiles.lean",
+      "sha256": "040e0e796764d3794a890620a1da6a23d61169624d326460f9f810f9375e920e",
+      "imports": [],
+      "theorems": [
+        "KdV.Lift.profile_hasDerivAt",
+        "KdV.Lift.extendProfile_continuous",
+        "KdV.Lift.primitive_zeroval",
+        "KdV.Lift.primitive_derivative_within"
+      ],
+      "definitions": [
+        "KdV.Lift.Profile",
+        "KdV.Lift.extendProfile",
+        "KdV.Lift.primitiveProfile",
+        "KdV.Lift.primitiveCLM"
+      ]
+    },
+    "KdV.Lift.Reflection": {
+      "source": "KdV/Lift/Reflection.lean",
+      "sha256": "c2a1696e240bf125323932a2a876562a5de48d1faf43b6fd4cbb9aef6b7a442c",
+      "imports": [
+        "KdV.Lift.Extension"
+      ],
+      "theorems": [
+        "KdV.Lift.clamp_continuous",
+        "KdV.Lift.mirror_continuous",
+        "KdV.Lift.mirrorScale_continuous",
+        "KdV.Lift.clamp_mem",
+        "KdV.Lift.mirror_inside",
+        "KdV.Lift.mirror_mem",
+        "KdV.Lift.reflect_eq",
+        "KdV.Lift.reflect_derivative"
+      ],
+      "definitions": [
+        "KdV.Lift.clamp",
+        "KdV.Lift.mirror",
+        "KdV.Lift.mirrorScale",
+        "KdV.Lift.reflect"
+      ]
+    },
+    "KdV.Lift.Sensitivity": {
+      "source": "KdV/Lift/Sensitivity.lean",
+      "sha256": "7fd07fd72926f7432d5c1fcf5a9da650edcd6b171a9f96bc0389c98e7e7278b3",
+      "imports": [
+        "KdV.Lift.Volterra"
+      ],
+      "theorems": [
+        "KdV.Lift.affine_profile_sensitivity"
+      ],
+      "definitions": [
+        "KdV.Lift.constantProfile"
+      ]
+    },
+    "KdV.Lift.SpatialFamily": {
+      "source": "KdV/Lift/SpatialFamily.lean",
+      "sha256": "dc025004b9381c66ef104f2318015fe25586a1cb1f6bc7f476d8af6c126e1cd2",
+      "imports": [
+        "KdV.Lift.ProfileEquation"
+      ],
+      "theorems": [
+        "KdV.Lift.spatial_lax_family"
+      ],
+      "definitions": []
+    },
+    "KdV.Lift.TerminalData": {
+      "source": "KdV/Lift/TerminalData.lean",
+      "sha256": "f38dbaf1c1af76864984b8b4898424701d9a27ae6c1c27ca7a2092da1a480b97",
+      "imports": [
+        "KdV.Lift.CauchySystems",
+        "KdV.Lift.Profiles"
+      ],
+      "theorems": [
+        "KdV.Lift.c1_terminal_data"
+      ],
+      "definitions": []
+    },
+    "KdV.Lift.Uniqueness": {
+      "source": "KdV/Lift/Uniqueness.lean",
+      "sha256": "33f684f377ee86e14633d998a2a6b7a40b84badd7dfb85b44162b66b88d3b655",
+      "imports": [],
+      "theorems": [
+        "KdV.Lift.zero_cauchy_unique"
+      ],
+      "definitions": []
+    },
+    "KdV.Lift.Volterra": {
+      "source": "KdV/Lift/Volterra.lean",
+      "sha256": "6a82bfc40eb56fc063457c228d289cfacbd6836a56250d2fe61a2682db892abf",
+      "imports": [
+        "KdV.Lift.Profiles",
+        "KdV.Lift.CauchySystems"
+      ],
+      "theorems": [
+        "KdV.Lift.volterra_invertible",
+        "KdV.Lift.parametrized_volterra"
+      ],
+      "definitions": [
+        "KdV.Lift.mulProfile",
+        "KdV.Lift.multiplicationCLM",
+        "KdV.Lift.volterra"
+      ]
+    },
+    "KdV.Moment.Balance": {
+      "source": "KdV/Moment/Balance.lean",
+      "sha256": "c6fbec05ec0d5cfad0c87cb29d33185b9ba993d661ca25d0c737a40a694c6598",
+      "imports": [],
+      "theorems": [
+        "KdV.Moment.integral_time_derivative",
+        "KdV.Moment.integral_balance",
+        "KdV.Moment.moment_rate"
+      ],
+      "definitions": []
+    },
+    "KdV.Moment.Green": {
+      "source": "KdV/Moment/Green.lean",
+      "sha256": "8fb25d8b5083822f187b267161392f8c7af21595a0ec4f2d1ac592d9814ca0f7",
+      "imports": [],
+      "theorems": [
+        "KdV.Moment.greenFlux_derivative",
+        "KdV.Moment.greenFlux_endpoint",
+        "KdV.Moment.airy_green_integral"
+      ],
+      "definitions": [
+        "KdV.Moment.greenFlux"
+      ]
+    },
+    "KdV.Moment.PaperDerivative": {
+      "source": "KdV/Moment/PaperDerivative.lean",
+      "sha256": "69529aa18c518544d5da743d598284fca674af8e499822dbbd21d4de71296047",
+      "imports": [
+        "KdV.Moment.Balance",
+        "KdV.Moment.Green",
+        "KdV.Moment.Weight",
+        "KdV.Lift.Nonlinear"
+      ],
+      "theorems": [
+        "KdV.Moment.paper_moment_derivative"
+      ],
+      "definitions": [
+        "KdV.Moment.ClassicalField",
+        "KdV.Moment.paperDensity",
+        "KdV.Moment.boundary"
+      ]
+    },
+    "KdV.Moment.Weight": {
+      "source": "KdV/Moment/Weight.lean",
+      "sha256": "37fd5457478182464dd0c478a11fc914ea89353b55601b5fc278d1c2fa3b5c41",
+      "imports": [],
+      "theorems": [
+        "KdV.Moment.weight_x",
+        "KdV.Moment.weight_t",
+        "KdV.Moment.weightedFlux_derivative",
+        "KdV.Moment.weightedFlux_endpoint",
+        "KdV.Moment.weighted_density_derivative",
+        "KdV.Moment.weighted_balance",
+        "KdV.Moment.weighted_flux_integral"
+      ],
+      "definitions": [
+        "KdV.Moment.weight",
+        "KdV.Moment.weightedFlux"
+      ]
+    },
+    "KdV.Operator.Accretive": {
+      "source": "KdV/Operator/Accretive.lean",
+      "sha256": "fc7cf14c05a12af9c5951179d8159f534eba0564be6ef44d7e909b4dbd86874d",
+      "imports": [
+        "KdV.Operator.RealInverse"
+      ],
+      "theorems": [
+        "KdV.operator_energy",
+        "KdV.operator_maximal_accretive"
+      ],
+      "definitions": []
+    },
+    "KdV.Operator.AdjointKernel": {
+      "source": "KdV/Operator/AdjointKernel.lean",
+      "sha256": "40636f46cad77b8671d1e0475fb1ae7c42758d0c250b77c602075ff48b358778",
+      "imports": [
+        "KdV.Operator.Shifts",
+        "KdV.Operator.SobolevDomain",
+        "KdV.Moment.Green"
+      ],
+      "theorems": [
+        "KdV.adjointKernel_exists",
+        "KdV.AdjointKernel.state_ae",
+        "KdV.AdjointKernel.green_pair",
+        "KdV.AdjointKernel.dx_timeTest",
+        "KdV.AdjointKernel.isAdjointTest",
+        "KdV.AdjointKernel.timeTest_rate"
+      ],
+      "definitions": [
+        "KdV.AdjointKernel",
+        "KdV.AdjointKernel.state",
+        "KdV.AdjointKernel.timeTest"
+      ]
+    },
+    "KdV.Operator.Balakrishnan": {
+      "source": "KdV/Operator/Balakrishnan.lean",
+      "sha256": "b99a92e3d80bce4679d308e1c745d52ef17fb02272dbbeb9ef786401981da1b5",
+      "imports": [
+        "KdV.Operator.Shifts"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.commute",
+        "KdV.ShiftFamily.continuous_shift_op",
+        "KdV.ShiftFamily.resolvent_norm",
+        "KdV.ShiftFamily.kernel_integrable",
+        "KdV.ShiftFamily.regularized_commute"
+      ],
+      "definitions": [
+        "KdV.ShiftFamily.resolvent",
+        "KdV.ShiftFamily.kernel",
+        "KdV.ShiftFamily.regularizedPower"
+      ]
+    },
+    "KdV.Operator.ComplexGraph": {
+      "source": "KdV/Operator/ComplexGraph.lean",
+      "sha256": "5101b73820e0f854b1f47e2054fd9a41409830db9cd93e995e8ebd9340b58505",
+      "imports": [
+        "KdV.Operator.PowerUniqueness"
+      ],
+      "theorems": [
+        "KdV.re_embed",
+        "KdV.im_embed",
+        "KdV.complex_ext",
+        "KdV.re_complex_smul",
+        "KdV.im_complex_smul",
+        "KdV.complexify_parts",
+        "KdV.complex_green_inverse"
+      ],
+      "definitions": [
+        "KdV.IntervalCL2",
+        "KdV.rePart",
+        "KdV.imPart",
+        "KdV.embedReal",
+        "KdV.realExtension",
+        "KdV.complexify",
+        "KdV.ComplexOperatorGraph"
+      ]
+    },
+    "KdV.Operator.ComplexPowers": {
+      "source": "KdV/Operator/ComplexPowers.lean",
+      "sha256": "09626ef03e10b450f298ceb3ae79296ad83d34c5fabd35faf971fad5ef02b12d",
+      "imports": [
+        "KdV.Operator.ComplexGraph"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.complex_resolvent",
+        "KdV.extendAt_apply",
+        "KdV.ShiftFamily.complex_fractional_integral",
+        "KdV.ShiftFamily.complex_power_iff_components",
+        "KdV.ShiftFamily.real_slice"
+      ],
+      "definitions": [
+        "KdV.extendAt",
+        "KdV.ShiftFamily.complexPowerGraph"
+      ]
+    },
+    "KdV.Operator.ComplexResolvent": {
+      "source": "KdV/Operator/ComplexResolvent.lean",
+      "sha256": "8626fc4f9da202f5a06eb26f9445a0bb2bfec7e99a3221713169a8a8bb7ca843",
+      "imports": [
+        "KdV.Operator.ComplexShifts"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.dense_range_G",
+        "KdV.complexGraph_closed_dense",
+        "KdV.complexGraph_singleValued",
+        "KdV.complex_right_half_plane"
+      ],
+      "definitions": []
+    },
+    "KdV.Operator.ComplexShifts": {
+      "source": "KdV/Operator/ComplexShifts.lean",
+      "sha256": "675eda391ee47568a2f3c0f62f2c281115995e2c014d4318cd8212788e803012",
+      "imports": [
+        "KdV.Operator.ComplexPowers"
+      ],
+      "theorems": [
+        "KdV.realPart_inner",
+        "KdV.complex_graph_accretive",
+        "KdV.complex_shift_exists"
+      ],
+      "definitions": []
+    },
+    "KdV.Operator.ComplexSobolev": {
+      "source": "KdV/Operator/ComplexSobolev.lean",
+      "sha256": "6004b7913663db8f5d2c7cb494f8f642711056f1195a14b136d80028e91604b8",
+      "imports": [
+        "KdV.Operator.SobolevDomain",
+        "KdV.Operator.ComplexGraph"
+      ],
+      "theorems": [
+        "KdV.complexWeakDeriv_iff_components",
+        "KdV.complexH3_iff_components",
+        "KdV.complexOperatorGraph_iff_sobolev"
+      ],
+      "definitions": [
+        "KdV.complexPair",
+        "KdV.HasIntervalComplexWeakDeriv",
+        "KdV.HasComplexH3WeakJet",
+        "KdV.ComplexSobolevKdVGraph"
+      ]
+    },
+    "KdV.Operator.FractionalGraph": {
+      "source": "KdV/Operator/FractionalGraph.lean",
+      "sha256": "d10da767bb8a71578625e909652e30e8ec91fec4fc2f6dce49f60879a59d309e",
+      "imports": [
+        "KdV.Operator.Balakrishnan",
+        "KdV.Operator.SingleValued"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.G_injective",
+        "KdV.ShiftFamily.integer_action",
+        "KdV.ShiftFamily.inverseIter_injective",
+        "KdV.ShiftFamily.powerGraph_closed",
+        "KdV.ShiftFamily.mem_powerGraph",
+        "KdV.ShiftFamily.inclusion_injective",
+        "KdV.ShiftFamily.test_mem_power"
+      ],
+      "definitions": [
+        "KdV.ShiftFamily.inverseIter",
+        "KdV.ShiftFamily.denominator",
+        "KdV.ShiftFamily.numerator",
+        "KdV.ShiftFamily.powerEquation",
+        "KdV.ShiftFamily.powerGraph",
+        "KdV.ShiftFamily.inclusion"
+      ]
+    },
+    "KdV.Operator.Graph": {
+      "source": "KdV/Operator/Graph.lean",
+      "sha256": "31d535aca0e47ee0a911fd7490ce83e6fefaebb7664057422a6bfbcab152008a",
+      "imports": [
+        "KdV.Paper.Obstruction",
+        "KdV.Control.TestOperator"
+      ],
+      "theorems": [
+        "KdV.test_in_operatorGraph",
+        "KdV.test_in_integerGraph"
+      ],
+      "definitions": [
+        "KdV.OperatorGraph",
+        "KdV.IntegerGraph"
+      ]
+    },
+    "KdV.Operator.GreenBound": {
+      "source": "KdV/Operator/GreenBound.lean",
+      "sha256": "234c03af77fd6e20796396c9444276dbc3c6b6ee0a3e1d94c257f109997e875c",
+      "imports": [
+        "KdV.Operator.GreenInverse"
+      ],
+      "theorems": [
+        "KdV.green_pointwise_bound",
+        "KdV.bounded_green_right_inverse"
+      ],
+      "definitions": []
+    },
+    "KdV.Operator.GreenDerivatives": {
+      "source": "KdV/Operator/GreenDerivatives.lean",
+      "sha256": "8cbcea19e996997cc900d7e205414ec5d7e377476dfd94e56e69149c0bdb7973",
+      "imports": [
+        "KdV.Control.WeakDerivativeGraph"
+      ],
+      "theorems": [
+        "KdV.greenDerivatives_exist"
+      ],
+      "definitions": [
+        "KdV.GreenDerivatives"
+      ]
+    },
+    "KdV.Operator.GreenInverse": {
+      "source": "KdV/Operator/GreenInverse.lean",
+      "sha256": "5c5cb8c14a74cbd652403f2c426d65240b5421f7de913bd9273429d8f45fa14f",
+      "imports": [
+        "KdV.Operator.Resolvent"
+      ],
+      "theorems": [
+        "KdV.green_boundary",
+        "KdV.ac_green",
+        "KdV.ae_green",
+        "KdV.ac_primitive",
+        "KdV.operatorGraph_green"
+      ],
+      "definitions": [
+        "KdV.greenC",
+        "KdV.greenS",
+        "KdV.greenQ",
+        "KdV.greenP",
+        "KdV.greenV",
+        "KdV.greenParameter"
+      ]
+    },
+    "KdV.Operator.PowerUniqueness": {
+      "source": "KdV/Operator/PowerUniqueness.lean",
+      "sha256": "07af60ee9283724df707a02faa9870fbf3c90e05e18a68ef9393be3ec392efff",
+      "imports": [
+        "KdV.Operator.FractionalGraph"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.canonical",
+        "KdV.ShiftFamily.powerGraph_canonical"
+      ],
+      "definitions": []
+    },
+    "KdV.Operator.PrincipalCore": {
+      "source": "KdV/Operator/PrincipalCore.lean",
+      "sha256": "eb593d654f8eccbe317f2951b6aae41477a91ebbc861d22c75a0b092b5cf395e",
+      "imports": [
+        "KdV.Operator.PrincipalGraph"
+      ],
+      "theorems": [
+        "KdV.kdV_regularized_core",
+        "KdV.kdVPrincipalGraph_eq_balakrishnan_closure"
+      ],
+      "definitions": [
+        "KdV.kdVBalakrishnanCore"
+      ]
+    },
+    "KdV.Operator.PrincipalGraph": {
+      "source": "KdV/Operator/PrincipalGraph.lean",
+      "sha256": "9973519c7deb672e3c7d06c5ccfb903e59d3a71e496773977fb6f4c779594432",
+      "imports": [
+        "KdV.Operator.PrincipalIntegral"
+      ],
+      "theorems": [
+        "KdV.ShiftFamily.complex_inverse_pow",
+        "KdV.kdVComplexIterate_iff",
+        "KdV.kdVPrincipalGraph_nat",
+        "KdV.kdVPrincipalGraph_zero",
+        "KdV.kdVPrincipalGraph_eq",
+        "KdV.kdVPrincipalGraph_real_slice",
+        "KdV.kdVRealPrincipalGraph_eq",
+        "KdV.kdVPrincipal_norm",
+        "KdV.kdVPrincipal_test"
+      ],
+      "definitions": [
+        "KdV.KdVComplexIterate",
+        "KdV.KdVPrincipalGraph",
+        "KdV.kdVRealPrincipalGraph",
+        "KdV.kdVPrincipalInclusion"
+      ]
+    },
+    "KdV.Operator.PrincipalIntegral": {
+      "source": "KdV/Operator/PrincipalIntegral.lean",
+      "sha256": "b5a1200c99d1a45ebcdbd86b492c8b558f9985b9b888436b5d7605f94d7b91ad",
+      "imports": [
+        "KdV.Operator.ComplexResolvent",
+        "KdV.Operator.ComplexSobolev"
+      ],
+      "theorems": [
+        "KdV.kdVAxisResolvent_positive",
+        "KdV.kdVAxisResolvent_zero",
+        "KdV.ShiftFamily.axis_eq",
+        "KdV.ShiftFamily.axis_zero_eq",
+        "KdV.kdVNegativeFraction_integrable",
+        "KdV.ShiftFamily.negativeFraction_eq"
+      ],
+      "definitions": [
+        "KdV.kdVAxisResolvent",
+        "KdV.complexifyCLM",
+        "KdV.kdVNegativeFraction"
+      ]
+    },
+    "KdV.Operator.RealInverse": {
+      "source": "KdV/Operator/RealInverse.lean",
+      "sha256": "10afb3c0e4e1f6d9702d1e500d2ee0ec978e089ea8dca77e1dbeb4165be91e67",
+      "imports": [
+        "KdV.Operator.GreenBound"
+      ],
+      "theorems": [
+        "KdV.operatorGraph_combine",
+        "KdV.operatorGraph_inverse_unique",
+        "KdV.real_green_inverse"
+      ],
+      "definitions": []
+    },
+    "KdV.Operator.Resolvent": {
+      "source": "KdV/Operator/Resolvent.lean",
+      "sha256": "991895a57e8a33bef934c4680021a659fa084dd8adeb8baff1b565e343ce290f",
+      "imports": [
+        "KdV.Operator.Graph"
+      ],
+      "theorems": [
+        "KdV.critical_cos_ne_one",
+        "KdV.operator_primitive_cont",
+        "KdV.homogeneous_terminal_profile",
+        "KdV.operatorGraph_zero_kernel"
+      ],
+      "definitions": []
+    },
+    "KdV.Operator.Shifts": {
+      "source": "KdV/Operator/Shifts.lean",
+      "sha256": "271a123ee7c15afec1e2001dd23ca1e65656c62ff4ed8740fd3675069d721585",
+      "imports": [
+        "KdV.Operator.Accretive"
+      ],
+      "theorems": [
+        "KdV.shifts_exist",
+        "KdV.ShiftFamily.difference",
+        "KdV.ShiftFamily.continuous_shift",
+        "KdV.ShiftFamily.core_bound"
+      ],
+      "definitions": [
+        "KdV.ShiftFamily"
+      ]
+    },
+    "KdV.Operator.SingleValued": {
+      "source": "KdV/Operator/SingleValued.lean",
+      "sha256": "222eda4a4ad5ab931d9c300715440f9a5d534b597ec6bf8ec8e7e32d0be14bca",
+      "imports": [
+        "KdV.Operator.RealInverse"
+      ],
+      "theorems": [
+        "KdV.operatorGraph_zero_input",
+        "KdV.operatorGraph_singleValued"
+      ],
+      "definitions": []
+    },
+    "KdV.Operator.SobolevDomain": {
+      "source": "KdV/Operator/SobolevDomain.lean",
+      "sha256": "bfee7f5ab2b271751a891206a17d8c5c5eb71cb7c2d075d7ec7ca58b202bf3d8",
+      "imports": [
+        "KdV.Operator.WeakDerivative"
+      ],
+      "theorems": [
+        "KdV.HasIntervalWeakDeriv.unique",
+        "KdV.interval_trace_unique",
+        "KdV.weakDeriv_trace_fundamental",
+        "KdV.HasH3WeakJet.representatives",
+        "KdV.operatorGraph_iff_sobolev"
+      ],
+      "definitions": [
+        "KdV.HasH3WeakJet",
+        "KdV.SobolevKdVGraph"
+      ]
+    },
+    "KdV.Operator.WeakDerivative": {
+      "source": "KdV/Operator/WeakDerivative.lean",
+      "sha256": "461e212edea70bf13eb303512762b99cb3116bb43b2a25e7908a58fa4bac16fe",
+      "imports": [
+        "KdV.Operator.GreenInverse",
+        "KdV.Spectrum.Direction"
+      ],
+      "theorems": [
+        "KdV.continuousOn_interval_memLp",
+        "KdV.weak_zero_is_constant",
+        "KdV.HasIntervalWeakDeriv.congr_ae",
+        "KdV.weakPrimitive_ac",
+        "KdV.weakPrimitive_hasWeakDeriv",
+        "KdV.weakDeriv_iff_primitive"
+      ],
+      "definitions": [
+        "KdV.HasIntervalWeakDeriv",
+        "KdV.weakPrimitive"
+      ]
+    },
+    "KdV.Paper.ClassicalAgreement": {
+      "source": "KdV/Paper/ClassicalAgreement.lean",
+      "sha256": "6ec049d5a2b3063ec4c505391808395da69bc186e11d047edb7bd368752079f8",
+      "imports": [
+        "KdV.Paper.ClassicalReduction",
+        "KdV.Control.ClassicalWeak"
+      ],
+      "theorems": [
+        "KdV.smooth_agreement_of_field",
+        "KdV.smooth_agreement_at_time",
+        "KdV.smooth_persistence_of_classical_existence",
+        "KdV.main_of_energy_and_classical_existence"
+      ],
+      "definitions": [
+        "KdV.ClassicalExistenceAt",
+        "KdV.SmoothClassicalExistence",
+        "KdV.SmallEnergyFlow.restrictRadius"
+      ]
+    },
+    "KdV.Paper.ClassicalReduction": {
+      "source": "KdV/Paper/ClassicalReduction.lean",
+      "sha256": "ea4e6f3a7d7e02aca74d0edc6d5a7034805c203bf52ce92867b2bc5c9cd711c2",
+      "imports": [
+        "KdV.Paper.Reduction",
+        "KdV.Lift.ClassicalLift"
+      ],
+      "theorems": [
+        "KdV.smooth_realization_on_ray",
+        "KdV.smooth_realization_on_mode_interval",
+        "KdV.smooth_realization_of_persistence",
+        "KdV.main_of_pde_inputs"
+      ],
+      "definitions": [
+        "KdV.SmoothTrajectory",
+        "KdV.SmoothAtTime",
+        "KdV.SmoothPersistence"
+      ]
+    },
+    "KdV.Paper.CriticalGeneratorFlow": {
+      "source": "KdV/Paper/CriticalGeneratorFlow.lean",
+      "sha256": "4682be09b6254b7540166bc03dd5b5b6c6e5a7e927e9c2115070780fc5f7fdc1",
+      "imports": [
+        "KdV.Paper.UniformGenerators",
+        "KdV.Control.SourceCausality",
+        "KdV.Paper.ScalarClassical"
+      ],
+      "theorems": [
+        "KdV.main_of_generators_and_scalar"
+      ],
+      "definitions": [
+        "KdV.criticalUniformNeumannOfGenerators"
+      ]
+    },
+    "KdV.Paper.CylinderExistence": {
+      "source": "KdV/Paper/CylinderExistence.lean",
+      "sha256": "47f5d4ade9e41e5e77685ca3070bbf1e1c689d5e66a69dcd39b9675117defdc2",
+      "imports": [
+        "KdV.Paper.ClassicalAgreement",
+        "KdV.Lift.CylinderExtension",
+        "KdV.Paper.NeumannFlow"
+      ],
+      "theorems": [
+        "KdV.smoothExistence_iff_cylinder",
+        "KdV.main_of_linear_and_cylinder"
+      ],
+      "definitions": [
+        "KdV.SmoothCylinderExistence"
+      ]
+    },
+    "KdV.Paper.EndpointRadius": {
+      "source": "KdV/Paper/EndpointRadius.lean",
+      "sha256": "0bc06d593c97fcdd568ddbe24ad987d9bd3c245d1b727619d1016d98660dd1f7",
+      "imports": [
+        "KdV.Paper.RealRestriction",
+        "KdV.Paper.NguyenEndpoints",
+        "KdV.Operator.PrincipalGraph"
+      ],
+      "theorems": [
+        "KdV.paper_common_radius"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.FixedRadius": {
+      "source": "KdV/Paper/FixedRadius.lean",
+      "sha256": "e4eb20dfe7ae307263232acd7cd15d0d76ea4a54002524af8b44885d2de3c282",
+      "imports": [
+        "KdV.Paper.FractionalEndpoints",
+        "KdV.Control.ZeroExtension"
+      ],
+      "theorems": [
+        "KdV.realExtensionNorms_subset",
+        "KdV.restrictionNorm_le_real",
+        "KdV.extensionNorms_zero_attained",
+        "KdV.restrictionNorm_zero",
+        "KdV.ShiftFamily.powerGraph_zero_iff",
+        "KdV.ShiftFamily.graphNorm_compares_sum",
+        "KdV.fixedRadius_of_obstruction",
+        "KdV.strongerClass_inherits"
+      ],
+      "definitions": [
+        "KdV.realExtensionNorms"
+      ]
+    },
+    "KdV.Paper.FractionalEndpoints": {
+      "source": "KdV/Paper/FractionalEndpoints.lean",
+      "sha256": "002215b01f5bde7c1c746949ca9ce3e8e0e75edaa9b43c27ce563aae317f6274",
+      "imports": [
+        "KdV.Operator.PowerUniqueness",
+        "KdV.Paper.StrongEndpoints"
+      ],
+      "theorems": [
+        "KdV.fractional_failure_of_obstruction",
+        "KdV.min_fractional_failure"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.JetClassicalExistence": {
+      "source": "KdV/Paper/JetClassicalExistence.lean",
+      "sha256": "f1e4cbedfff1a61e0b4500795a88970d2f01d56ca15a65addbccb91eda089ac8",
+      "imports": [
+        "KdV.Control.TranslationJet",
+        "KdV.Control.EllipticRegularity",
+        "KdV.Control.WeakElliptic",
+        "KdV.Paper.CylinderExistence"
+      ],
+      "theorems": [
+        "KdV.smoothInput_dirichletSlice",
+        "KdV.classical_of_secondEnergyJet",
+        "KdV.classical_of_translated_family"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.Main": {
+      "source": "KdV/Paper/Main.lean",
+      "sha256": "c3b6eb36d1ed624eb03f579fb666516956567af636c642485bae529b89c3297c",
+      "imports": [
+        "KdV.Paper.MotherClassical",
+        "KdV.Paper.RayCylinder",
+        "KdV.Control.PreparationRadius",
+        "KdV.Control.PreparedForcing"
+      ],
+      "theorems": [
+        "KdV.ray_cylinder_input",
+        "KdV.paper_obstruction",
+        "KdV.paper_fractional_corollary"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.ModeData": {
+      "source": "KdV/Paper/ModeData.lean",
+      "sha256": "9a23331f65af7a8c2d2a352045601d37509a1e8a6519c56ff1fc18eedb48554c",
+      "imports": [
+        "KdV.Spectrum.CriticalMode",
+        "KdV.Positivity.Boundary",
+        "KdV.Positivity.Affine",
+        "KdV.Paper.Obstruction",
+        "KdV.Positivity.Coercive",
+        "KdV.Moment.Weight"
+      ],
+      "theorems": [
+        "KdV.ModeSetup.affine_coercive",
+        "KdV.ModeSetup.boundary_nonneg",
+        "KdV.ModeSetup.obstruction_of_estimates"
+      ],
+      "definitions": [
+        "KdV.ModeSetup"
+      ]
+    },
+    "KdV.Paper.ModeSetup": {
+      "source": "KdV/Paper/ModeSetup.lean",
+      "sha256": "a449ad5c35d9de29b89de1413d314315e042403d7361d46c004d70766bc96027",
+      "imports": [
+        "KdV.Paper.ModeData"
+      ],
+      "theorems": [
+        "KdV.modeSetup_of_mode",
+        "KdV.modeSetup_of_critical"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.MotherClassical": {
+      "source": "KdV/Paper/MotherClassical.lean",
+      "sha256": "ccc112cf798f0536754553928e1945553344ca0ab8f0f793c0f8dca493a731a4",
+      "imports": [
+        "KdV.Paper.JetClassicalExistence",
+        "KdV.Control.NonlinearRestriction",
+        "KdV.Control.PreparedJoin",
+        "KdV.Control.MotherTrajectory"
+      ],
+      "theorems": [
+        "KdV.prepared_mother_classical"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.NeumannFlow": {
+      "source": "KdV/Paper/NeumannFlow.lean",
+      "sha256": "71a79d13d9d2feffec68b0d520da49387acbca9a663f69300ff8286bbe74dcf0",
+      "imports": [
+        "KdV.Control.NeumannCausality",
+        "KdV.Paper.Reduction"
+      ],
+      "theorems": [
+        "KdV.UniformLinearNeumann.radius_pos",
+        "KdV.UniformLinearNeumann.radius_le",
+        "KdV.UniformLinearNeumann.admissible",
+        "KdV.UniformLinearNeumann.choice_spec",
+        "KdV.UniformLinearNeumann.trajectory_on",
+        "KdV.UniformLinearNeumann.eval_le"
+      ],
+      "definitions": [
+        "KdV.UniformLinearNeumann",
+        "KdV.UniformLinearNeumann.radius",
+        "KdV.UniformLinearNeumann.choice",
+        "KdV.UniformLinearNeumann.trajectory",
+        "KdV.UniformLinearNeumann.toSmallEnergyFlow"
+      ]
+    },
+    "KdV.Paper.NguyenEndpoints": {
+      "source": "KdV/Paper/NguyenEndpoints.lean",
+      "sha256": "8f2ea51f346fce6855e379502cd28fd2cde4d13b3b1b6cbc064d593dc5732fa5",
+      "imports": [
+        "KdV.Paper.Main",
+        "KdV.Control.UnrestrictedProduct",
+        "KdV.Control.NguyenSolution",
+        "KdV.Control.WeakTraceUniqueness"
+      ],
+      "theorems": [
+        "KdV.nguyen_iff_energy",
+        "KdV.paper_obstruction_nguyen"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.Obstruction": {
+      "source": "KdV/Paper/Obstruction.lean",
+      "sha256": "7fb17c75ed8c5b1e4343ff70c8326c70ead4cf1996c4b6a562f4a5ee9d00c011",
+      "imports": [
+        "KdV.Control.Closure",
+        "KdV.Control.WeakEquation",
+        "KdV.Control.EndpointLogic",
+        "KdV.Spectrum.Length",
+        "KdV.Estimates.Terminal",
+        "KdV.Estimates.Monotone"
+      ],
+      "theorems": [
+        "KdV.obstruction_of_rayEstimates",
+        "KdV.failure_of_obstruction"
+      ],
+      "definitions": [
+        "KdV.Critical",
+        "KdV.testState",
+        "KdV.EnergyReach",
+        "KdV.ObstructionAt",
+        "KdV.Theorem11",
+        "KdV.RayEstimates"
+      ]
+    },
+    "KdV.Paper.PrincipalCorollary": {
+      "source": "KdV/Paper/PrincipalCorollary.lean",
+      "sha256": "5af39af5662fa51bdd79e768f36f8772bfc570f6e49ab8e7d54775c369c79238",
+      "imports": [
+        "KdV.Paper.Main",
+        "KdV.Paper.PrincipalEndpoints"
+      ],
+      "theorems": [
+        "KdV.paper_principal_corollary"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.PrincipalEndpoints": {
+      "source": "KdV/Paper/PrincipalEndpoints.lean",
+      "sha256": "29c0aa709aa90b735f7b73aa3c2de06a37aa9067e4527bf7c0ea48134420ba39",
+      "imports": [
+        "KdV.Operator.PrincipalGraph",
+        "KdV.Paper.StrongEndpoints"
+      ],
+      "theorems": [
+        "KdV.principal_failure_of_obstruction",
+        "KdV.principal_min_failure"
+      ],
+      "definitions": []
+    },
+    "KdV.Paper.RayCylinder": {
+      "source": "KdV/Paper/RayCylinder.lean",
+      "sha256": "fc233caae8d17f1f934d1e043660b0cddc597304aac528cb02ac40125798bddd",
+      "imports": [
+        "KdV.Paper.ShortCylinder"
+      ],
+      "theorems": [
+        "KdV.paper_of_ray_cylinder"
+      ],
+      "definitions": [
+        "KdV.RayCylinderInput"
+      ]
+    },
+    "KdV.Paper.RealRestriction": {
+      "source": "KdV/Paper/RealRestriction.lean",
+      "sha256": "571d32629f96f233f315f5bbd79afa536052666ef0cca69a8a45276be8a828a3",
+      "imports": [
+        "KdV.Paper.FixedRadius"
+      ],
+      "theorems": [
+        "KdV.conjugateL2_ae",
+        "KdV.reflectL2_ae",
+        "KdV.conjugateL2_norm",
+        "KdV.fourier_conjugateL2",
+        "KdV.exists_real_extension_le",
+        "KdV.extensionNorms_real_nonempty_iff",
+        "KdV.restrictionNorm_eq_real"
+      ],
+      "definitions": [
+        "KdV.conjugateL2",
+        "KdV.reflectL2"
+      ]
+    },
+    "KdV.Paper.Reduction": {
+      "source": "KdV/Paper/Reduction.lean",
+      "sha256": "9434f1c5319d1b6ca974a415173dd01125ff74a97b637b1801d3ed2ac7f86646",
+      "imports": [
+        "KdV.Estimates.SmoothMoment",
+        "KdV.Paper.ModeSetup",
+        "KdV.Control.SmallData"
+      ],
+      "theorems": [
+        "KdV.obstruction_of_flow_and_lift",
+        "KdV.main_of_analytic_inputs"
+      ],
+      "definitions": [
+        "KdV.SmallEnergyFlow",
+        "KdV.SmoothRealization"
+      ]
+    },
+    "KdV.Paper.ScalarClassical": {
+      "source": "KdV/Paper/ScalarClassical.lean",
+      "sha256": "00220551e0d6369cdf3eee838b106154df90520a370667597bf0b5cad607c02d",
+      "imports": [
+        "KdV.Lift.CylinderExtension",
+        "KdV.Control.AdjointHigher",
+        "KdV.Paper.CylinderExistence"
+      ],
+      "theorems": [
+        "KdV.CylinderRegularity.closed_kdv",
+        "KdV.Lift.CylinderSource.spatial_jets_eq",
+        "KdV.Lift.CylinderSource.scalar_regularity",
+        "KdV.Lift.CylinderSource.interior_kdv",
+        "KdV.smoothCylinder_iff_scalar"
+      ],
+      "definitions": [
+        "KdV.CylinderRegularity",
+        "KdV.InteriorKdV",
+        "KdV.CylinderRegularity.toSource",
+        "KdV.SmoothScalarExistence"
+      ]
+    },
+    "KdV.Paper.ShortCylinder": {
+      "source": "KdV/Paper/ShortCylinder.lean",
+      "sha256": "547b52e13e9eaedb4a0ae3b2d5661d56ca6742898ad36c0bf3b54164d6dd1ce5",
+      "imports": [
+        "KdV.Paper.VerifiedLinear"
+      ],
+      "theorems": [
+        "KdV.paper_of_short_cylinder"
+      ],
+      "definitions": [
+        "KdV.ShortCylinderInput",
+        "KdV.ModeSetup.limitTime"
+      ]
+    },
+    "KdV.Paper.SmoothTests": {
+      "source": "KdV/Paper/SmoothTests.lean",
+      "sha256": "ecb336e20f528e073b75de9e6c06fa99c882f1cd996dbc71016f247682063f60",
+      "imports": [
+        "KdV.Paper.NguyenEndpoints"
+      ],
+      "theorems": [
+        "KdV.smooth_tests_imply_forced",
+        "KdV.smoothTestSolution_iff_nguyen"
+      ],
+      "definitions": [
+        "KdV.LinearTestAt",
+        "KdV.SmoothTestSolution"
+      ]
+    },
+    "KdV.Paper.StrongEndpoints": {
+      "source": "KdV/Paper/StrongEndpoints.lean",
+      "sha256": "40419411f8f8c5f497f4705878f2f30873b97db3428ea78f8be8a516e05dd8d6",
+      "imports": [
+        "KdV.Paper.Obstruction",
+        "KdV.Control.RestrictionNorm"
+      ],
+      "theorems": [
+        "KdV.strongNull_of_strongExact",
+        "KdV.strong_failure_of_obstruction"
+      ],
+      "definitions": [
+        "KdV.StrongNull",
+        "KdV.StrongExact"
+      ]
+    },
+    "KdV.Paper.UniformGenerators": {
+      "source": "KdV/Paper/UniformGenerators.lean",
+      "sha256": "0008b6c35545c220d76f9299fcf4b8b642b2b674a3fc51bfd9ac0de17fb9acd2",
+      "imports": [
+        "KdV.Control.LinearResponseGenerators",
+        "KdV.Paper.NeumannFlow"
+      ],
+      "theorems": [
+        "KdV.bounded_response_of_generators"
+      ],
+      "definitions": [
+        "KdV.ForcedEnergyUnique",
+        "KdV.uniformNeumannOfGenerators"
+      ]
+    },
+    "KdV.Paper.Verification": {
+      "source": "KdV/Paper/Verification.lean",
+      "sha256": "33a945ab0fab2645988ed01931ed250f34604d99dc466172288b593e38109716",
+      "imports": [
+        "KdV.Paper.CylinderExistence",
+        "KdV.Paper.FractionalEndpoints"
+      ],
+      "theorems": [
+        "KdV.critical_length_pos",
+        "KdV.corollary_of_theorem11",
+        "KdV.paper_of_linear_and_classical"
+      ],
+      "definitions": [
+        "KdV.LinearPDEInput",
+        "KdV.ClassicalPDEInput",
+        "KdV.FractionalCorollary"
+      ]
+    },
+    "KdV.Paper.VerifiedLinear": {
+      "source": "KdV/Paper/VerifiedLinear.lean",
+      "sha256": "7bcfce7fc5d7fff2c5580e4134a03c17e786221b94fde5ed26db4466758d7134",
+      "imports": [
+        "KdV.Paper.Verification",
+        "KdV.Paper.UniformGenerators",
+        "KdV.Control.ConcreteGenerators",
+        "KdV.Control.OrbitClassical",
+        "KdV.Control.SourceCausality"
+      ],
+      "theorems": [
+        "KdV.classical_neumann_generators",
+        "KdV.linear_pde_input",
+        "KdV.paper_of_classical_pde"
+      ],
+      "definitions": []
+    },
+    "KdV.Positivity.Affine": {
+      "source": "KdV/Positivity/Affine.lean",
+      "sha256": "c163bc723fd6eac6dfc3e363c32a42a4805e443563ef0d9592c4d5d398783164",
+      "imports": [],
+      "theorems": [
+        "KdV.Positivity.clamped_ibp_twice",
+        "KdV.Positivity.affine_weight_integral",
+        "KdV.Positivity.affine_Q"
+      ],
+      "definitions": []
+    },
+    "KdV.Positivity.Boundary": {
+      "source": "KdV/Positivity/Boundary.lean",
+      "sha256": "a7b6eda5c8930ff25cf72cf07de75c328b31c17737294ed0d17297863979252f",
+      "imports": [],
+      "theorems": [
+        "KdV.Positivity.boundaryForm_pos",
+        "KdV.Positivity.exists_common_scale",
+        "KdV.Positivity.boundary_short_time"
+      ],
+      "definitions": [
+        "KdV.Positivity.boundaryForm"
+      ]
+    },
+    "KdV.Positivity.Coercive": {
+      "source": "KdV/Positivity/Coercive.lean",
+      "sha256": "b5a7d007a38ea3c1f1ba10869528d356a733b512d30fecc67aa3e6653b2f12dc",
+      "imports": [],
+      "theorems": [
+        "KdV.Positivity.affine_norm_bound",
+        "KdV.Positivity.affine_norm_coercive"
+      ],
+      "definitions": []
+    },
+    "KdV.Spectrum.CriticalMode": {
+      "source": "KdV/Spectrum/CriticalMode.lean",
+      "sha256": "83fefd209df428af0f1877976dfc4206a4da30e86e7f485271ddd52bd4d1d255",
+      "imports": [
+        "KdV.Spectrum.HigherJet",
+        "KdV.Spectrum.Direction"
+      ],
+      "theorems": [
+        "KdV.Spectrum.exists_critical_mode",
+        "KdV.Spectrum.IsCriticalMode.scale",
+        "KdV.Spectrum.IsCriticalMode.test_direction"
+      ],
+      "definitions": [
+        "KdV.Spectrum.IsCriticalMode"
+      ]
+    },
+    "KdV.Spectrum.Direction": {
+      "source": "KdV/Spectrum/Direction.lean",
+      "sha256": "6fff45fe71e227853cce3f328de6cd56d6da01fcb65a4c9f414a8ff600e05917",
+      "imports": [],
+      "theorems": [
+        "KdV.Spectrum.normalized_direction"
+      ],
+      "definitions": []
+    },
+    "KdV.Spectrum.Frequencies": {
+      "source": "KdV/Spectrum/Frequencies.lean",
+      "sha256": "428b82575441ecbe207b416547c5d2c7856d342ce0c23517c79cd50ddacf35a1",
+      "imports": [
+        "KdV.Spectrum.Length",
+        "KdV.Spectrum.Phase"
+      ],
+      "theorems": [
+        "KdV.Spectrum.frequencies"
+      ],
+      "definitions": [
+        "KdV.Spectrum.FrequencyData"
+      ]
+    },
+    "KdV.Spectrum.HigherJet": {
+      "source": "KdV/Spectrum/HigherJet.lean",
+      "sha256": "26cc88d4b81ece2206eb4c9edc046dfa1811485cb41ff3214a6c1cff2d4d58b2",
+      "imports": [
+        "KdV.Spectrum.Traces"
+      ],
+      "theorems": [
+        "KdV.Spectrum.jet_evolution",
+        "KdV.Spectrum.higher_boundary"
+      ],
+      "definitions": []
+    },
+    "KdV.Spectrum.Length": {
+      "source": "KdV/Spectrum/Length.lean",
+      "sha256": "f6ad15ebca804585fb9124039139a7d641aa2462cee43223c1f2b1e63f005e90",
+      "imports": [],
+      "theorems": [
+        "KdV.Spectrum.form_mod_three",
+        "KdV.Spectrum.admissible_iff",
+        "KdV.Spectrum.length_pos",
+        "KdV.Spectrum.form_eq_of_length_eq",
+        "KdV.Spectrum.representation_independent",
+        "KdV.Spectrum.length_ne_integer_period"
+      ],
+      "definitions": [
+        "KdV.Spectrum.form",
+        "KdV.Spectrum.length"
+      ]
+    },
+    "KdV.Spectrum.Phase": {
+      "source": "KdV/Spectrum/Phase.lean",
+      "sha256": "3ce760549d74359e7ce5789e48daf1f5c527f0518b3a8e4dcf4db8b9d1b8da0f",
+      "imports": [],
+      "theorems": [
+        "KdV.Spectrum.phase_data",
+        "KdV.Spectrum.oriented_phase"
+      ],
+      "definitions": [
+        "KdV.Spectrum.angle"
+      ]
+    },
+    "KdV.Spectrum.Traces": {
+      "source": "KdV/Spectrum/Traces.lean",
+      "sha256": "059691cc0bfa631c322c03c74667b96344a658ce0d86d6395180c2a7b53c9a36",
+      "imports": [
+        "KdV.Spectrum.Frequencies",
+        "KdV.Spectrum.Waves"
+      ],
+      "theorems": [
+        "KdV.Spectrum.boundary_jet",
+        "KdV.Spectrum.initial_mean"
+      ],
+      "definitions": []
+    },
+    "KdV.Spectrum.Waves": {
+      "source": "KdV/Spectrum/Waves.lean",
+      "sha256": "9cc758c764dec47e8d8b2c995767a4f393de1c667e346f9a6e3149ea51340aa9",
+      "imports": [],
+      "theorems": [
+        "KdV.Spectrum.jet_x",
+        "KdV.Spectrum.modeJet_x",
+        "KdV.Spectrum.modeJet_iterated",
+        "KdV.Spectrum.mode_pde",
+        "KdV.Spectrum.mode_smooth"
+      ],
+      "definitions": [
+        "KdV.Spectrum.mix",
+        "KdV.Spectrum.jet",
+        "KdV.Spectrum.modeJet"
+      ]
+    }
+  },
+  "module_count": 176,
+  "public_theorem_count": 630,
+  "public_definition_count": 291,
+  "axioms_by_theorem": {
+    "KdV.adjoint_spatial_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.adjoint_spatial_jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.adjoint_spatial_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.adjoint_time_jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.adjoint_first_partials": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.spatial_partial_contDiffOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.adjoint_third_spatial_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyFlux_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_energy_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedTimeRate_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.linear_spatial_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.linear_temporal_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_forcedWeak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.integral_intervalMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testTimeRate_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_spatial_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_temporal_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalLinearSolver_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fieldState_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fieldState_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.continuous_memLp_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_dirichlet_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_energy_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.approximate_inside_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.lowerBound_of_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.compact_data_compatible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_generators_of_orbits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTimeCLM_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.all_ports_zero_prefix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.linearInput_prefix_gradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.flatten_delayedProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShiftEnergy_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShift_energyProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ForcedWeak.congr_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_rightShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.nonlinear_forcedWeak_rightShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.exactForcedWeak_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.denseNeumannInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.extendLinearNeumann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smoothControls_dense": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.normalized_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weak_of_within_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.classicalSource_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.null_of_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.not_locallyNull_of_ray": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.control_pullback": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.least_nonnegative_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energy_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyPair_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energy_norm_compare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.DirichletSlice.weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.interval_integral_congr_from_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.timeIntegratedGradient_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyCurve_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energy_time_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.integratedGradient_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.interval_translate_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.interval_translate_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.interval_translate_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.translatedEnergy_curve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.translatedEnergy_gradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.linearInputCLM_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forced_mild_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.duhamel_contracts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.exists_forced_trajectory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedTrajectory_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedTrajectory_weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedTrajectory_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedTrajectory_contDiffAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedWeak_family_contDiffAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.timeProfile_contDiffAt_of_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.prefixBilinear_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forced_mild_prefix_gradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forced_prefix_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedTrajectory_prefix_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sourceTensor_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sourceTensor_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smoothForcings_dense": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.compatibleInput_dense": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.core_uniform_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.approx_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.uniform_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.tendsto_homogeneous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous_add_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.shift_vanishes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous_commute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.generator_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.probe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.load_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.forced_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.linear_energy_sup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.linear_energy_estimate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.linear_multiplier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasClassicalNeumann.add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasClassicalNeumann.smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testTensor_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannGenerators.onCompatible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannGenerators.boundedSolver": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannGenerators.uniformly_bounded_solvers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ZeroKernelTests.integrated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ZeroKernelTests.zero_trajectory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_integrated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_zero_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShiftEnergy_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShiftLp_of_translated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedTrajectory_delay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedTrajectory_local_translation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.flatten_trajectoryProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalEnergyPair_grad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalEnergyState_val": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.classical_energy_mild": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.trajectoryProfile_family_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalEnergyPair_family_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.motherControl_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.motherControl_before": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.motherControl_after": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.motherControl_shiftedLp_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.motherTrajectory_family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.motherTrajectory_eventually_weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime_norm_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.causal_prefix_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.all_mild_in_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.pack_energy_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.unique_energy_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.neumannShape_traces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.neumannShape_jets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shapeState_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.slopeState_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.boundaryCorrection_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.neumann_lift_cancellation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.addNeumannLift_recovers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.EnergySolution.nguyen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.nguyen_recover_traces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_neg_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.duhamel_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.duhamel_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.mild_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.energy_of_mild": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.small_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.small_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.solutionRadius_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.dataRadius_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.radius_contracts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.exists_small_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.translated_energy_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.nonlinearWeak_restrict_translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.derivativeWithin_of_weak_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RegularLinearOrbit.classicalField_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.pastPart_contDiff_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.pastFieldState_contDiff_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.bodyState_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.bodyState_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.bodyState_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.pastBodyState_contDiff_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.pastBodyState_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedLp_zeroShift_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedLp_zeroShift_norm_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.bodyForcings_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testFamily_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testFamily_kdv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.initialJet_family_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.initialJet_zero_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepCut_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepCut_plateau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepCut_off": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.initialJet_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.timePoly_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prehistory_residual_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prehistory_residual_matching": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testState_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_mother_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedGrad_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedEnergy_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_mother_prefix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepJet_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepPolynomial_space": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedJet_space": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedBody_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedFullForce_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedFullForce_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedPastForce_C2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedPastForce_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedPastForce_early": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedPastForce_late": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedForces_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedFullForcing_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedPastForce_ae_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fieldState_time_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedState_at_join": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.left_history_of_prefix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepCut_flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepCut_outside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_spatial_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_off": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_join": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_zero_amplitude": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedBody_join_jets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalEnergyPair_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalEnergyPair_small_amplitude": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.prepared_prefix_agreement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedInput_contDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.shiftedTrajectory_contDiffAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.profile_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.integralAt_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.profileToLp_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.primitiveCLM_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.dirichletSlice_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadratic_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.exists_quadratic_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.stable_quadratic_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadraticTangent_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadraticResidual_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadraticResidual_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadratic_mild_contDiffAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadratic_branch_contDiffAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.evolved_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.le_fourierWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.norm_le_extension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.norm_le_restrictionNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.p_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.r_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.p_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.r_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.p_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.val_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.vel_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.val_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.vel_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.val_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.ellipticRhs_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.shiftedTrajectory_translation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.uniform_small_radii": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.absorb_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.orbitExtension_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.orbitExtension_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.forcedOrbit_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.forcedOrbit_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.forcedOrbit_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannRep.weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannRep.bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannRep.unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forced_dirichlet_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalNeumannRep_of_field": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.boundedSolverOfCompatibleExistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sobolevProfile_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sobolevProfile_spatial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sobolevProfile_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sobolevProfile_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_prefix_tests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_zero_prefix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.source_prefix_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.causal_of_critical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.memLp_primitive_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.primitiveProduct_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.primitiveProduct_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.spatialProductCLM_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.spaceTimeProductCLM_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.spaceTime_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyProductCLM_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyProductCLM_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyProductCLM_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smooth_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testKdV_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.test_iterate_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShift_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShift_ae_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShift_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShiftLp_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShiftLp_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShiftLp_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShift_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShift_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.integral_prefix_of_tail_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.segmentLpCLM_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedProfile_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedProfile_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedProfile_contDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedLp_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedLp_contDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedLp_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.parameter_translation_derivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.translatedEnergy_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.translated_initial_velocity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakSliceProduct_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakPair_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakH1Product_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakH1Product_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakIdentity_iff_forced_of_h1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakDeriv_iff_residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakDeriv_curve_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.bounded_weakDerivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.shape_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_elliptic_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.controlledGraph_of_weak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.DirichletSlice.gradient_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energy_eq_of_profile_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_energy_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_energy_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.clampField_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rectState_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rectState_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.segment_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.intervalInner_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.interval_mul_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rectPairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testResidual_eq_clm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testResidual_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.primitive_l2_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.dirichlet_linf_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weak_slice_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_restrict_translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_sub_curves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_zero_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedWeak_unique_curves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosida_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosida_accretive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosida_on_domain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosida_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosida_contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosida_velocity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosida_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.nested_interval_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.zeroExtend_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.norm_zeroExtend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.zeroExtend_agrees": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.young_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.affine_perturbation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.curvature_loss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.initial_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.initial_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.perturb_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.quadratic_near_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.initial_linear_pairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.curvature_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.initial_spatial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.integral_product_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.L1_square_le_L2_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.jet_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.jet_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.time_jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.weight_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.boundary_pair_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.moment_derivative_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.moment_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.spatialL2_eq_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.smooth_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.spatialL2_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.integral_abs_product_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.integral_abs_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.sobolev_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.cubic_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.taylor_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.taylor_left_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.absorb_terminal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.terminal_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.terminal_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.terminal_spatial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.affine_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.spatial_cauchy_system": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.temporal_cauchy_system": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.classical_lift_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.spatial_relation_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.defect_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.defect_second_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.compatibility_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.zero_left_cauchy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.rectExtend_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.rectTimeRate_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.rectExtend_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.rectTimeRate_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.rectExtend_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.rectExtend_space": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.defect_vanishes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.tangentExtend_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.tangentExtend_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.tangentExtend_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.join_segment_solutions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.bounded_lipschitz_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.lifted_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.lifted_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.lifted_third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.airylift_of_lax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.nonlinear_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.affine_profile_equations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.profile_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.extendProfile_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.primitive_zeroval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.primitive_derivative_within": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.clamp_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.mirror_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.mirrorScale_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.clamp_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.mirror_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.mirror_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.reflect_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.reflect_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.affine_profile_sensitivity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.spatial_lax_family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.c1_terminal_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.zero_cauchy_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.volterra_invertible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.parametrized_volterra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.integral_time_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.integral_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.moment_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.greenFlux_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.greenFlux_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.airy_green_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.paper_moment_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weight_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weight_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weightedFlux_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weightedFlux_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weighted_density_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weighted_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weighted_flux_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operator_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operator_maximal_accretive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.adjointKernel_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.state_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.green_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.dx_timeTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.isAdjointTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.timeTest_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.commute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.continuous_shift_op": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.resolvent_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.kernel_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.regularized_commute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.re_embed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.im_embed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complex_ext": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.re_complex_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.im_complex_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexify_parts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complex_green_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.complex_resolvent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.extendAt_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.complex_fractional_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.complex_power_iff_components": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.real_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.dense_range_G": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexGraph_closed_dense": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexGraph_singleValued": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complex_right_half_plane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.realPart_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complex_graph_accretive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complex_shift_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexWeakDeriv_iff_components": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexH3_iff_components": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexOperatorGraph_iff_sobolev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.G_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.integer_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.inverseIter_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.powerGraph_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.mem_powerGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.inclusion_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.test_mem_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.test_in_operatorGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.test_in_integerGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.green_pointwise_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.bounded_green_right_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.greenDerivatives_exist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.green_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ac_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ae_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ac_primitive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operatorGraph_green": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.canonical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.powerGraph_canonical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdV_regularized_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVPrincipalGraph_eq_balakrishnan_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.complex_inverse_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVComplexIterate_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVPrincipalGraph_nat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVPrincipalGraph_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVPrincipalGraph_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVPrincipalGraph_real_slice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVRealPrincipalGraph_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVPrincipal_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVPrincipal_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVAxisResolvent_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVAxisResolvent_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.axis_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.axis_zero_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVNegativeFraction_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.negativeFraction_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operatorGraph_combine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operatorGraph_inverse_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.real_green_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.critical_cos_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operator_primitive_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.homogeneous_terminal_profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operatorGraph_zero_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shifts_exist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.continuous_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.core_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operatorGraph_zero_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operatorGraph_singleValued": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasIntervalWeakDeriv.unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.interval_trace_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakDeriv_trace_fundamental": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasH3WeakJet.representatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.operatorGraph_iff_sobolev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.continuousOn_interval_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weak_zero_is_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasIntervalWeakDeriv.congr_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakPrimitive_ac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakPrimitive_hasWeakDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakDeriv_iff_primitive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smooth_agreement_of_field": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smooth_agreement_at_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smooth_persistence_of_classical_existence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.main_of_energy_and_classical_existence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smooth_realization_on_ray": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smooth_realization_on_mode_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smooth_realization_of_persistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.main_of_pde_inputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.main_of_generators_and_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smoothExistence_iff_cylinder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.main_of_linear_and_cylinder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_common_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.realExtensionNorms_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.restrictionNorm_le_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.extensionNorms_zero_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.restrictionNorm_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.powerGraph_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.graphNorm_compares_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fixedRadius_of_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.strongerClass_inherits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fractional_failure_of_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.min_fractional_failure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smoothInput_dirichletSlice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_of_secondEnergyJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_of_translated_family": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ray_cylinder_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_fractional_corollary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.affine_coercive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.boundary_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.obstruction_of_estimates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.modeSetup_of_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.modeSetup_of_critical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepared_mother_classical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.radius_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.radius_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.admissible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.choice_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.trajectory_on": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.eval_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.nguyen_iff_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_obstruction_nguyen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.obstruction_of_rayEstimates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.failure_of_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_principal_corollary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.principal_failure_of_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.principal_min_failure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_of_ray_cylinder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.conjugateL2_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.reflectL2_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.conjugateL2_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fourier_conjugateL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.exists_real_extension_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.extensionNorms_real_nonempty_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.restrictionNorm_eq_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.obstruction_of_flow_and_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.main_of_analytic_inputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.CylinderRegularity.closed_kdv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.CylinderSource.spatial_jets_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.CylinderSource.scalar_regularity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.CylinderSource.interior_kdv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smoothCylinder_iff_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_of_short_cylinder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smooth_tests_imply_forced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smoothTestSolution_iff_nguyen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.strongNull_of_strongExact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.strong_failure_of_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.bounded_response_of_generators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.critical_length_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.corollary_of_theorem11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_of_linear_and_classical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classical_neumann_generators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.linear_pde_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.paper_of_classical_pde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.clamped_ibp_twice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.affine_weight_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.affine_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.boundaryForm_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.exists_common_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.boundary_short_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.affine_norm_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.affine_norm_coercive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.exists_critical_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.IsCriticalMode.scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.IsCriticalMode.test_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.normalized_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.frequencies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.jet_evolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.higher_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.form_mod_three": [
+      "propext"
+    ],
+    "KdV.Spectrum.admissible_iff": [
+      "propext"
+    ],
+    "KdV.Spectrum.length_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.form_eq_of_length_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.representation_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.length_ne_integer_period": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.phase_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.oriented_phase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.boundary_jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.initial_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.jet_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.modeJet_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.modeJet_iterated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.mode_pde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.mode_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axioms_by_definition": {
+    "KdV.energyFlux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.forcedTimeRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testTimeRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fieldProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fieldState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testMul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.initialJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.PhysicalOrbitRealization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTimeCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.delayedProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShiftEnergy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.responseOfEnergySolver": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LocallyNull": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LocallyExact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.MixedL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.EnergyPair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyConstraints": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.EnergyBanach": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.evalEnergy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyPaperNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyCurve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.timeIntegratedGradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.translatedEnergyPair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.translatedEnergy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.linearInputCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.forcedTrajectory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.prefixBilinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sourceTensor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smoothForcings": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.approxOrbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.homogeneous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.solutionOperator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.KernelData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.load": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasClassicalNeumann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.initialInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.controlInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sourceInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannGenerators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ZeroKernelTests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.trajectoryProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalEnergyPair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.classicalEnergyState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.motherControl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.motherInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.beforeTime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.Causal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.neumannShape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.neumannSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shapeState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.slopeState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.boundaryCorrection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.addNeumannLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.NguyenSolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.KdVForcing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.NeumannData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ForcedWeak": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.duhamel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.solutionRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearNeumannResponse.dataRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.pastPart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.bodyState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testFamily": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepCut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.timePoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.timePoly₁": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.timePoly₂": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prehistoryResidual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prehistoryResidual₁": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prehistoryResidual₂": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepPolynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.prepPolynomial₁": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedDt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedBody": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedFullForce": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedPastForce": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.preparedFullForcing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.OnSegment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.flattenProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.profileToLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.integralAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.primitiveProfileCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.primitiveCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightTraceCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadraticResidual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadraticTangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.quadraticLinearization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RegularLinearOrbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RegularLinearOrbit.add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.initialOrbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.forcingOrbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RegularSourceData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RegularSourceData.zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RegularSourceData.tensor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RegularSourceData.add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.boundarySourceData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.WholeL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.fourierWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.extensionNorms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.restrictionNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.r": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.val": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.vel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.ellipticRhs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SecondEnergyJet.ControlledGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.orbitExtension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.forcedOrbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannRep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannRep.add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalNeumannRep.smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.compatibleData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sobolevProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.primitiveProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.primitiveProductLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.spatialProductCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.spaceTimeProductCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyGradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.energyProductCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.intervalOpen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.intervalMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.IntervalL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.smoothSubspace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testDerivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testKdV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rightShiftLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.segmentLpCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.shiftedLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.translatedSecondJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakSliceConstant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakSliceProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakH1Product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.sobolevResidual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.responseOfCriticalEnergySolver": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.DirichletSlice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SpaceTimeField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.dtField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.dxField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.WeakIdentity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.EnergySolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.clampField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rectState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testResidual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosida": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.yosidaEvolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.zeroExtend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.initialLoss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.curvatureField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.LiftData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.spatialL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.spatialH1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Estimates.moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.classicalFieldFromJets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.ClassicalSource": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.defect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.defectX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.CylinderSource": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.rectExtend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.rectTimeRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.CylinderSource.extend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.ClassicalSource.restrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.tangentExtend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.IsSegmentSolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.lifted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.Profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.extendProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.primitiveProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.primitiveCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.clamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.mirror": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.mirrorScale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.reflect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.constantProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.mulProfile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.multiplicationCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Lift.volterra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.greenFlux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.ClassicalField": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.paperDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Moment.weightedFlux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.AdjointKernel.timeTest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.resolvent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.regularizedPower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.IntervalCL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.rePart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.imPart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.embedReal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.realExtension": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexify": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ComplexOperatorGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.extendAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.complexPowerGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexPair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasIntervalComplexWeakDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasComplexH3WeakJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ComplexSobolevKdVGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.inverseIter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.denominator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.numerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.powerEquation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.powerGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily.inclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.OperatorGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.IntegerGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.GreenDerivatives": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.greenC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.greenS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.greenQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.greenP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.greenV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.greenParameter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVBalakrishnanCore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.KdVComplexIterate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.KdVPrincipalGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVRealPrincipalGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVPrincipalInclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVAxisResolvent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.complexifyCLM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.kdVNegativeFraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShiftFamily": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasH3WeakJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SobolevKdVGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.HasIntervalWeakDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.weakPrimitive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalExistenceAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothClassicalExistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmallEnergyFlow.restrictRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothTrajectory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothAtTime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothPersistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.criticalUniformNeumannOfGenerators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothCylinderExistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.realExtensionNorms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.choice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.trajectory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.UniformLinearNeumann.toSmallEnergyFlow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Critical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.testState": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.EnergyReach": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ObstructionAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Theorem11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RayEstimates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.RayCylinderInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.conjugateL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.reflectL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmallEnergyFlow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothRealization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.CylinderRegularity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.InteriorKdV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.CylinderRegularity.toSource": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothScalarExistence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ShortCylinderInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ModeSetup.limitTime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearTestAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.SmoothTestSolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.StrongNull": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.StrongExact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ForcedEnergyUnique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.uniformNeumannOfGenerators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.LinearPDEInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.ClassicalPDEInput": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.FractionalCorollary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Positivity.boundaryForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.IsCriticalMode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.FrequencyData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.form": [
+      "propext"
+    ],
+    "KdV.Spectrum.length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.angle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.mix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KdV.Spectrum.modeJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "unconditional_main_checked": true,
+  "unconditional_fractional_corollary_checked": true,
+  "paper_exports_checked": {
+    "KdV.paper_obstruction": true,
+    "KdV.paper_fractional_corollary": true,
+    "KdV.paper_obstruction_nguyen": true,
+    "KdV.paper_principal_corollary": true,
+    "KdV.kdVPrincipalGraph_eq_balakrishnan_closure": true,
+    "KdV.paper_common_radius": true
+  },
+  "manuscript": {
+    "version": "v37",
+    "title": "Failure of small-time local null controllability for the KdV equation at critical lengths with L2 Neumann controls",
+    "authors": [
+      "Yuesheng Zhuo",
+      "Zhaobo Liu"
+    ],
+    "source_filename": "main.tex",
+    "source_sha256": "b2fa02c2bb02c859e635e061103275e10d760e3e26b3b7f1c9154d16b79b91f7",
+    "manuscript_included": false,
+    "source_binding": "Read and compared with the unchanged formal sources on 2026-12-06; the human-readable semantic review is in AUDIT_REPORT.md."
+  },
+  "independent_contracts": [
+    "V37Audit.actual_nonzero_solution",
+    "V37Audit.admissible_length",
+    "V37Audit.right_neumann_test",
+    "V37Audit.statement"
+  ],
+  "semantic_review": "See verification/AUDIT_REPORT.md; not inferred from compilation."
+}

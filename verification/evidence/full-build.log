@@ -1,0 +1,245 @@
+$ lake build
+✔ [3158/3235] Built KdV.Lift.Nonlinear (6.8s)
+✔ [3159/3235] Built KdV.Lift.Compatibility (6.8s)
+✔ [3160/3235] Built KdV.Estimates.Monotone (6.7s)
+✔ [3161/3235] Built KdV.Estimates.Terminal (6.7s)
+✔ [3162/3235] Built KdV.Control.Spaces (7.2s)
+✔ [3163/3235] Built KdV.Moment.Green (7.2s)
+✔ [3164/3235] Built KdV.Lift.Uniqueness (7.2s)
+✔ [3166/3235] Built KdV.Estimates.Taylor (7.1s)
+✔ [3167/3235] Built KdV.Moment.Balance (7.4s)
+✔ [3168/3235] Built KdV.Moment.Weight (7.3s)
+✔ [3172/3235] Built KdV.Estimates.Initial (7.2s)
+✔ [3173/3235] Built KdV.Control.QuadraticFlow (7.5s)
+✔ [3174/3239] Built KdV.Lift.Profiles (7.6s)
+✔ [3175/3239] Built KdV.Lift.IntervalODE (7.5s)
+✔ [3179/3239] Built KdV.Estimates.IntegralBounds (7.4s)
+✔ [3181/3239] Built KdV.Spectrum.Phase (3.7s)
+✔ [3183/3239] Built KdV.Spectrum.Length (4.0s)
+✔ [3184/3239] Built KdV.Positivity.Coercive (4.5s)
+✔ [3186/3325] Built KdV.Positivity.Affine (5.0s)
+✔ [3187/3325] Built KdV.Control.EndpointLogic (4.7s)
+✔ [3209/3325] Built KdV.Spectrum.Waves (4.9s)
+✔ [3210/3374] Built KdV.Positivity.Boundary (4.9s)
+✔ [3281/3436] Built KdV.Control.TestOperator (5.1s)
+✔ [3282/3436] Built KdV.Control.WeakEquation (5.2s)
+✔ [3283/3436] Built KdV.Control.ClassicalEnergy (5.1s)
+✔ [3284/3436] Built KdV.Lift.Extension (4.0s)
+✔ [3285/3436] Built KdV.Estimates.Sobolev (5.2s)
+✔ [3286/3436] Built KdV.Lift.CauchySystems (5.3s)
+✔ [3287/3436] Built KdV.Lift.Defect (5.5s)
+✔ [3288/3436] Built KdV.Moment.PaperDerivative (5.7s)
+✔ [3289/3436] Built KdV.Spectrum.Direction (2.6s)
+✔ [3290/3436] Built KdV.Control.Density (2.8s)
+✔ [3291/3436] Built KdV.Spectrum.Frequencies (3.3s)
+✔ [3292/3436] Built KdV.Control.ZeroExtension (3.2s)
+✔ [3293/3436] Built KdV.Control.SmallData (3.3s)
+✔ [3294/3436] Built KdV.Control.QuadraticSmooth (3.0s)
+✔ [3295/3436] Built KdV.Control.RestrictionNorm (4.5s)
+✔ [3296/3436] Built KdV.Control.CompatibilityData (4.5s)
+✔ [3297/3436] Built KdV.Control.AdjointDerivatives (4.0s)
+✔ [3298/3436] Built KdV.Control.WeakProduct (4.0s)
+✔ [3299/3436] Built KdV.Lift.Reflection (5.1s)
+✔ [3300/3436] Built KdV.Lift.ClassicalJets (4.5s)
+✔ [3301/3436] Built KdV.Control.EnergyBudget (5.0s)
+✔ [3302/3436] Built KdV.Lift.TerminalData (4.8s)
+✔ [3303/3436] Built KdV.Control.LinearMultiplier (4.6s)
+✔ [3304/3436] Built KdV.Estimates.TerminalSpatial (5.4s)
+✔ [3305/3436] Built KdV.Control.Closure (3.2s)
+✔ [3306/3436] Built KdV.Control.Direction (3.8s)
+ℹ [3307/3436] Built KdV.Spectrum.Traces (3.1s)
+info: KdV/Spectrum/Traces.lean:41:38: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [3308/3436] Built KdV.Lift.Volterra (6.2s)
+⚠ [3309/3436] Built KdV.Control.PrehistoryJets (2.4s)
+warning: KdV/Control/PrehistoryJets.lean:41:51: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.add_apply, Pi.pow_apply, id_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KdV/Control/PrehistoryJets.lean:45:49: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.add_apply, Pi.pow_apply, id_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: KdV/Control/PrehistoryJets.lean:41:84: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KdV/Control/PrehistoryJets.lean:45:82: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KdV/Control/PrehistoryJets.lean:41:84: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: KdV/Control/PrehistoryJets.lean:45:82: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: KdV/Control/PrehistoryJets.lean:65:83: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KdV/Control/PrehistoryJets.lean:67:103: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KdV/Control/PrehistoryJets.lean:65:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: KdV/Control/PrehistoryJets.lean:67:103: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: KdV/Control/PrehistoryJets.lean:81:16: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: KdV/Control/PrehistoryJets.lean:81:16: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3310/3436] Built KdV.Control.AdjointHigher (2.2s)
+✔ [3311/3436] Built KdV.Control.Primitive (2.9s)
+✔ [3312/3436] Built KdV.Paper.Obstruction (2.6s)
+✔ [3313/3436] Built KdV.Spectrum.HigherJet (2.4s)
+✔ [3314/3436] Built KdV.Estimates.InitialSpatial (3.1s)
+✔ [3315/3436] Built KdV.Control.PrehistoryFamily (2.2s)
+✔ [3316/3436] Built KdV.Lift.Sensitivity (3.1s)
+✔ [3317/3436] Built KdV.Control.LinearEnergyEstimate (4.1s)
+✔ [3318/3436] Built KdV.Operator.Graph (2.2s)
+✔ [3319/3436] Built KdV.Spectrum.CriticalMode (2.3s)
+✔ [3320/3436] Built KdV.Paper.StrongEndpoints (2.5s)
+✔ [3321/3436] Built KdV.Lift.ProfileEquation (1.9s)
+✔ [3322/3436] Built KdV.Control.EnergySpace (4.1s)
+✔ [3323/3436] Built KdV.Control.PreparedField (3.1s)
+✔ [3324/3436] Built KdV.Paper.ModeData (1.8s)
+✔ [3325/3436] Built KdV.Operator.Resolvent (2.4s)
+✔ [3326/3436] Built KdV.Control.TranslatedData (2.5s)
+✔ [3327/3436] Built KdV.Control.PreparedTraces (2.4s)
+✔ [3328/3436] Built KdV.Estimates.ModeWeights (2.3s)
+✔ [3329/3436] Built KdV.Paper.ModeSetup (2.5s)
+✔ [3330/3436] Built KdV.Operator.GreenInverse (2.2s)
+✔ [3331/3436] Built KdV.Lift.SpatialFamily (3.8s)
+✔ [3332/3436] Built KdV.Control.SpaceTimeProduct (4.3s)
+✔ [3333/3436] Built KdV.Estimates.SmoothMoment (2.3s)
+✔ [3334/3436] Built KdV.Operator.GreenBound (2.2s)
+✔ [3335/3436] Built KdV.Operator.WeakDerivative (2.2s)
+✔ [3336/3436] Built KdV.Lift.ClassicalLift (2.4s)
+✔ [3337/3436] Built KdV.Paper.Reduction (2.2s)
+✔ [3338/3436] Built KdV.Operator.RealInverse (2.4s)
+✔ [3339/3436] Built KdV.Operator.SobolevDomain (2.3s)
+✔ [3340/3436] Built KdV.Control.ClassicalProfiles (2.2s)
+✔ [3341/3436] Built KdV.Lift.CylinderExtension (2.2s)
+✔ [3342/3436] Built KdV.Paper.ClassicalReduction (1.0s)
+✔ [3343/3436] Built KdV.Control.ClassicalGreen (2.4s)
+✔ [3344/3436] Built KdV.Control.SobolevRepresentative (2.5s)
+✔ [3345/3436] Built KdV.Operator.Accretive (2.6s)
+✔ [3346/3436] Built KdV.Operator.SingleValued (2.8s)
+✔ [3347/3436] Built KdV.Control.ClassicalWeak (1.8s)
+✔ [3348/3436] Built KdV.Control.WeakDerivativeGraph (2.2s)
+✔ [3349/3436] Built KdV.Operator.Shifts (2.4s)
+✔ [3350/3436] Built KdV.Paper.ClassicalAgreement (1.6s)
+⚠ [3351/3436] Built KdV.Control.NonlinearNeumann (9.5s)
+warning: KdV/Control/NonlinearNeumann.lean:143:43: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+✔ [3352/3436] Built KdV.Control.EnergyTimeRegularity (2.5s)
+✔ [3353/3436] Built KdV.Operator.GreenDerivatives (2.5s)
+✔ [3354/3436] Built KdV.Operator.AdjointKernel (2.6s)
+✔ [3355/3436] Built KdV.Control.NguyenSolution (1.8s)
+✔ [3356/3436] Built KdV.Control.UnrestrictedProduct (3.1s)
+✔ [3357/3436] Built KdV.Operator.Balakrishnan (4.4s)
+✔ [3358/3436] Built KdV.Operator.FractionalGraph (2.1s)
+✔ [3359/3436] Built KdV.Control.Yosida (2.6s)
+✔ [3360/3436] Built KdV.Control.WeakLimit (6.5s)
+✔ [3361/3436] Built KdV.Operator.PowerUniqueness (1.7s)
+✔ [3362/3436] Built KdV.Control.YosidaLimit (2.9s)
+✔ [3363/3436] Built KdV.Control.LinearWeakUniqueness (2.0s)
+✔ [3364/3436] Built KdV.Paper.FractionalEndpoints (2.4s)
+✔ [3365/3436] Built KdV.Operator.ComplexGraph (3.3s)
+✔ [3366/3436] Built KdV.Control.DenseLinearResponse (5.2s)
+✔ [3367/3436] Built KdV.Paper.FixedRadius (2.3s)
+✔ [3368/3436] Built KdV.Control.HomogeneousEvolution (3.3s)
+✔ [3369/3436] Built KdV.Operator.ComplexSobolev (2.3s)
+✔ [3370/3436] Built KdV.Operator.ComplexPowers (3.4s)
+✔ [3371/3436] Built KdV.Control.NeumannCausality (14s)
+✔ [3372/3436] Built KdV.Control.ClassicalLinearBound (3.6s)
+✔ [3373/3436] Built KdV.Control.ForcingDensity (3.7s)
+✔ [3374/3436] Built KdV.Control.WeakEnergyUnique (4.1s)
+✔ [3375/3436] Built KdV.Control.HomogeneousGenerator (4.3s)
+✔ [3376/3436] Built KdV.Operator.ComplexShifts (2.6s)
+✔ [3377/3436] Built KdV.Control.ClassicalForcedWeak (1.9s)
+✔ [3378/3436] Built KdV.Paper.RealRestriction (5.4s)
+✔ [3379/3436] Built KdV.Control.TimeDelay (2.1s)
+✔ [3380/3436] Built KdV.Control.SmoothForcing (3.1s)
+✔ [3381/3436] Built KdV.Operator.ComplexResolvent (3.1s)
+⚠ [3382/3436] Built KdV.Paper.NeumannFlow (4.0s)
+warning: KdV/Paper/NeumannFlow.lean:60:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: KdV/Paper/NeumannFlow.lean:68:2: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [3383/3436] Built KdV.Control.SourceCausality (4.2s)
+✔ [3384/3436] Built KdV.Control.KernelResidual (2.7s)
+✔ [3385/3436] Built KdV.Control.MotherControl (2.8s)
+✔ [3386/3436] Built KdV.Paper.CylinderExistence (2.0s)
+✔ [3387/3436] Built KdV.Control.RegularLinearOrbit (2.7s)
+✔ [3388/3436] Built KdV.Control.DelayEnergy (4.3s)
+✔ [3389/3436] Built KdV.Paper.Verification (2.4s)
+✔ [3390/3436] Built KdV.Operator.PrincipalIntegral (4.8s)
+✔ [3391/3436] Built KdV.Paper.ScalarClassical (2.8s)
+✔ [3392/3436] Built KdV.Control.NeumannLifting (2.6s)
+✔ [3393/3436] Built KdV.Control.DelayWeak (2.8s)
+✔ [3394/3436] Built KdV.Control.OrbitClassical (2.9s)
+✔ [3395/3436] Built KdV.Control.ForcedParameter (19s)
+✔ [3396/3436] Built KdV.Operator.PrincipalGraph (2.1s)
+✔ [3397/3436] Built KdV.Control.RegularSourceData (2.3s)
+✔ [3398/3436] Built KdV.Control.SecondEnergyJet (2.5s)
+✔ [3399/3436] Built KdV.Control.SmoothLinearExtension (10s)
+✔ [3400/3436] Built KdV.Paper.PrincipalEndpoints (2.2s)
+✔ [3401/3436] Built KdV.Control.ControlSourcePrefix (3.9s)
+✔ [3402/3436] Built KdV.Operator.PrincipalCore (3.7s)
+✔ [3403/3436] Built KdV.Control.EnergyTranslation (3.1s)
+✔ [3404/3436] Built KdV.Control.EllipticRegularity (3.4s)
+✔ [3405/3436] Built KdV.Control.ManufacturedEnergy (3.4s)
+✔ [3406/3436] Built KdV.Control.WeakElliptic (3.4s)
+✔ [3407/3436] Built KdV.Control.LocalTranslation (5.1s)
+✔ [3408/3436] Built KdV.Control.LinearResponseGenerators (3.0s)
+✔ [3409/3436] Built KdV.Control.WeakRestriction (2.3s)
+✔ [3410/3436] Built KdV.Control.WeakTraceUniqueness (2.6s)
+✔ [3411/3436] Built KdV.Control.ConcreteGenerators (2.0s)
+✔ [3412/3436] Built KdV.Control.NonlinearRestriction (2.7s)
+✔ [3413/3436] Built KdV.Paper.UniformGenerators (4.0s)
+✔ [3414/3436] Built KdV.Control.TranslationJet (6.5s)
+✔ [3415/3436] Built KdV.Paper.CriticalGeneratorFlow (1.7s)
+✔ [3416/3436] Built KdV.Paper.VerifiedLinear (1.7s)
+✔ [3417/3436] Built KdV.Paper.JetClassicalExistence (1.7s)
+✔ [3418/3436] Built KdV.Paper.ShortCylinder (1.5s)
+✔ [3419/3436] Built KdV.Paper.RayCylinder (1.3s)
+✔ [3420/3436] Built KdV.Control.ForcedPrefix (12s)
+✔ [3421/3436] Built KdV.Control.PreparedTrajectory (1.5s)
+✔ [3422/3436] Built KdV.Control.PastForcing (2.3s)
+✔ [3423/3436] Built KdV.Control.PreparedJoin (2.3s)
+✔ [3424/3436] Built KdV.Control.PreparedEnergy (2.5s)
+✔ [3425/3436] Built KdV.Control.ShiftedTrajectory (2.6s)
+✔ [3426/3436] Built KdV.Control.PreparedForcing (1.5s)
+✔ [3427/3436] Built KdV.Control.MotherTrajectory (2.0s)
+✔ [3428/3436] Built KdV.Paper.MotherClassical (2.0s)
+✔ [3429/3436] Built KdV.Control.PreparationRadius (2.5s)
+✔ [3430/3436] Built KdV.Paper.Main (1.4s)
+✔ [3431/3436] Built KdV.Paper.NguyenEndpoints (1.6s)
+✔ [3432/3436] Built KdV.Paper.PrincipalCorollary (1.7s)
+✔ [3433/3436] Built KdV.Paper.EndpointRadius (1.0s)
+✔ [3434/3436] Built KdV.Paper.SmoothTests (2.2s)
+✔ [3435/3436] Built KdV (1.2s)
+Build completed successfully (3436 jobs).
+
+Exit code: 0

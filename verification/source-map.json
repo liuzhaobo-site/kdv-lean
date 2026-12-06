@@ -1,0 +1,247 @@
+{
+  "manuscript_version": "v37",
+  "source_file": "main.tex",
+  "source_sha256": "b2fa02c2bb02c859e635e061103275e10d760e3e26b3b7f1c9154d16b79b91f7",
+  "reviewer": "Codex",
+  "review_date": "2026-12-06",
+  "labelled_blocks": [
+    {
+      "label": "thm:obstruction",
+      "same_ignoring_whitespace": true,
+      "v35_lines": [
+        125,
+        132
+      ],
+      "v37_lines": [
+        140,
+        147
+      ],
+      "normalized_sha256": "9f65988b04cbee50b3800dfdbf40900ccb3a93fdfe78f2d1f8e12ad4e60c120c",
+      "lean_declarations": [
+        "KdV.paper_obstruction_nguyen"
+      ],
+      "manuscript_number": "Theorem 1.1"
+    },
+    {
+      "label": "cor:powers",
+      "same_ignoring_whitespace": true,
+      "v35_lines": [
+        154,
+        161
+      ],
+      "v37_lines": [
+        170,
+        177
+      ],
+      "normalized_sha256": "f1f1ab8a3f5309d47355004d3dfa9187afd1eda1645125b44236d874400d4f18",
+      "lean_declarations": [
+        "KdV.paper_principal_corollary",
+        "KdV.paper_common_radius"
+      ],
+      "manuscript_number": "Corollary 1.2"
+    },
+    {
+      "label": "eq:pde",
+      "same_ignoring_whitespace": true,
+      "v35_lines": [
+        57,
+        63
+      ],
+      "v37_lines": [
+        69,
+        75
+      ],
+      "normalized_sha256": "b43e615b41d33a7d3429248a28a1fffd207ad82c22539ada821dd2bb680878cf",
+      "lean_declarations": [
+        "KdV.WeakIdentity",
+        "KdV.EnergySolution",
+        "KdV.NguyenSolution"
+      ],
+      "manuscript_number": "Equation (1.1)"
+    },
+    {
+      "label": "eq:length",
+      "same_ignoring_whitespace": true,
+      "v35_lines": [
+        98,
+        101
+      ],
+      "v37_lines": [
+        111,
+        114
+      ],
+      "normalized_sha256": "3e22bbe0e3b2a7e1fc51889f364e704615f9ca12be679a06f9720633170b96a0",
+      "lean_declarations": [
+        "KdV.Critical",
+        "KdV.Spectrum.length"
+      ],
+      "manuscript_number": "Equation (1.2)"
+    },
+    {
+      "label": "eq:operator",
+      "same_ignoring_whitespace": true,
+      "v35_lines": [
+        143,
+        145
+      ],
+      "v37_lines": [
+        159,
+        161
+      ],
+      "normalized_sha256": "628df80fea24b927cd450464f608e7222b4d51a31a5131ebaf312f20ae0544b9",
+      "lean_declarations": [
+        "KdV.OperatorGraph",
+        "KdV.operatorGraph_iff_sobolev"
+      ],
+      "manuscript_number": "Equation (1.3)"
+    },
+    {
+      "label": "eq:lax",
+      "same_ignoring_whitespace": true,
+      "v35_lines": [
+        250,
+        253
+      ],
+      "v37_lines": [
+        270,
+        273
+      ],
+      "normalized_sha256": "05255d53517159d587653b39287862ab56fab7e236518cf1d5b4b72ef5b456ed",
+      "lean_declarations": [
+        "KdV.Lift.classical_lift_exists"
+      ],
+      "manuscript_number": "Equation (2.1)"
+    },
+    {
+      "label": "eq:lift-id",
+      "same_ignoring_whitespace": true,
+      "v35_lines": [
+        280,
+        282
+      ],
+      "v37_lines": [
+        301,
+        303
+      ],
+      "normalized_sha256": "3450f46ffce2233efac032805cb7580525e14ce4fba998f989d3c1d8655a021a",
+      "lean_declarations": [
+        "KdV.Lift.nonlinear_identity"
+      ],
+      "manuscript_number": "Equation (2.2)"
+    },
+    {
+      "label": "eq:Jprime",
+      "same_ignoring_whitespace": true,
+      "v35_lines": [
+        309,
+        313
+      ],
+      "v37_lines": [
+        330,
+        334
+      ],
+      "normalized_sha256": "193b575aa1e5ddc9e3d7caa43cef8d4864e047d62a77bc63433dce422f8b972e",
+      "lean_declarations": [
+        "KdV.Moment.paper_moment_derivative"
+      ],
+      "manuscript_number": "Equation (2.3)"
+    }
+  ],
+  "proof_display_locations": [
+    {
+      "id": "D001",
+      "v37_line": 232,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D002",
+      "v37_line": 257,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D003",
+      "v37_line": 270,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D004",
+      "v37_line": 281,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D005",
+      "v37_line": 287,
+      "status": "Reviewed; punctuation or constant names only"
+    },
+    {
+      "id": "D006",
+      "v37_line": 294,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D007",
+      "v37_line": 301,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D008",
+      "v37_line": 307,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D009",
+      "v37_line": 316,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D010",
+      "v37_line": 323,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D011",
+      "v37_line": 330,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D012",
+      "v37_line": 338,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D013",
+      "v37_line": 348,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D014",
+      "v37_line": 354,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D015",
+      "v37_line": 376,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D016",
+      "v37_line": 384,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D017",
+      "v37_line": 391,
+      "status": "Reviewed; punctuation or constant names only"
+    },
+    {
+      "id": "D018",
+      "v37_line": 398,
+      "status": "Unchanged formula"
+    },
+    {
+      "id": "D019",
+      "v37_line": 403,
+      "status": "Reviewed; punctuation or constant names only"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+$ lake env lean verification/statement-audit.lean
+'V37Audit.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V37Audit.admissible_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V37Audit.right_neumann_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V37Audit.actual_nonzero_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Exit code: 0

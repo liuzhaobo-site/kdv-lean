@@ -1,0 +1,9 @@
+{
+  "version": "v37",
+  "title": "Failure of small-time local null controllability for the KdV equation at critical lengths with L2 Neumann controls",
+  "authors": ["Yuesheng Zhuo", "Zhaobo Liu"],
+  "source_filename": "main.tex",
+  "source_sha256": "b2fa02c2bb02c859e635e061103275e10d760e3e26b3b7f1c9154d16b79b91f7",
+  "manuscript_included": false,
+  "source_binding": "Read and compared with the unchanged formal sources on 2026-12-06; the human-readable semantic review is in AUDIT_REPORT.md."
+}
